@@ -1,22 +1,22 @@
 {
- "generatedAt": "2026-12-07T15:27:00.195Z",
+ "generatedAt": "2026-12-14T21:14:47.141Z",
  "sources": {
   "openFoodFacts": {
-   "count": 1026,
-   "importedAt": "2026-12-07T15:26:53.965Z",
+   "count": 733,
+   "importedAt": "2026-12-14T21:14:41.791Z",
    "license": "ODbL 1.0"
   },
   "curated": {
-   "added": 852,
-   "enriched": 124
+   "added": 855,
+   "enriched": 121
   },
   "excluded": 130,
   "barcodes": {
-   "assigned": 476,
-   "fused": 41
+   "assigned": 479,
+   "fused": 39
   }
  },
- "count": 1450,
+ "count": 1266,
  "products": [
   {
    "id": "off-3770037280016",
@@ -162,11 +162,6 @@
      "quantity": "1,65 L",
      "container": "Pack",
      "barcode": "3080216055336"
-    },
-    {
-     "quantity": "3,3 L",
-     "container": "Pack",
-     "barcode": "3080216055275"
     }
    ],
    "barcodes": [
@@ -174,8 +169,7 @@
     "3080216055336",
     "3080216052649",
     "3080216056975",
-    "3080216043937",
-    "3080216055275"
+    "3080216043937"
    ],
    "country": null,
    "thumb": "img/f5f4382a40221a.webp"
@@ -190,7 +184,7 @@
    "sugar": 0,
    "kcal": 15,
    "quantity": "250 ml",
-   "image": "https://images.openfoodfacts.org/images/products/308/021/605/5428/front_fr.189.400.jpg",
+   "image": "https://images.openfoodfacts.org/images/products/308/021/605/5428/front_fr.191.400.jpg",
    "ingredients": "Eau, malt d’orge, aromes naturels, extrait de houblon",
    "description": "Bière blonde aromatisée sans alcool",
    "labels": [],
@@ -313,7 +307,7 @@
   {
    "id": "off-3760192493819",
    "barcode": "3760192493819",
-   "name": "Kombucha Gingembre",
+   "name": "Kombucha Gingembre Bio",
    "brand": "Ucha",
    "cat": "kombucha",
    "abv": null,
@@ -322,10 +316,9 @@
    "quantity": "75 cl",
    "image": "https://images.openfoodfacts.org/images/products/376/019/249/3819/front_fr.3.400.jpg",
    "ingredients": "Kombucha* gazéifié (eau filtrée, sucre de canne blond* (consommé en grande partie lors de la fermentation), the vert culture de kombucha*), jus de gingembre* 0,8%, extrait de gingembre*. Le Kombucha contient des traces d'alcool (1,2% vol.)",
-   "description": "Plongez dans une expérience épicée et pétillante avec notre Kombucha Goodsy gingembre .\nSavourez la fusion parfaite entre la fraîcheur de notre boisson et la vivacité du gingembre, pour une sensation revigorante à chaque gorgée.\nLaissez-vous envoûter par son caractère unique et sa saveur exaltante, et laissez le gingembre dynamiser votre journée avec énergie et vitalité.",
+   "description": null,
    "labels": [
     "organic",
-    "eu-organic",
     "bio"
    ],
    "origin": null,
@@ -333,34 +326,19 @@
    "source": "off",
    "region": "Nouvelle-Aquitaine",
    "style": "Kombucha",
-   "price": "3,40 €",
+   "price": null,
    "note": null,
    "formats": [
     {
      "quantity": "75 cl",
      "container": null,
      "barcode": "3760192493819"
-    },
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3760192498838"
     }
    ],
    "barcodes": [
-    "3760192493819",
-    "3760192498838",
-    "0633710760638"
+    "3760192493819"
    ],
-   "country": "Italie",
-   "shopUrls": {
-    "Sanzalc": "https://www.sanzalc.com/products/kombucha-goodsy-gingembre",
-    "Gueule de Joie": "https://www.gueuledejoie.com/products/koko-kombucha-gingembre-citron"
-   },
-   "retailers": [
-    "Sanzalc",
-    "Gueule de Joie"
-   ],
+   "country": "France",
    "thumb": "img/fb723c04f0c49c.webp"
   },
   {
@@ -1104,7 +1082,6 @@
     "3760192494137",
     "3760192493291",
     "3760192495103",
-    "3760192498852",
     "3770017807007",
     "3770017807103",
     "3770017807110"
@@ -1172,7 +1149,7 @@
    "sugar": 5.1,
    "kcal": 31,
    "quantity": "275 ml",
-   "image": "https://images.openfoodfacts.org/images/products/308/021/605/0225/front_fr.112.400.jpg",
+   "image": "https://images.openfoodfacts.org/images/products/308/021/605/0225/front_fr.115.400.jpg",
    "ingredients": "Eau, sucre, MALT D'ORGE, jus de sureau à base de jus concentré (2%), jus de cerise griotte à base de jus concentré (1%), dioxyde de carbone, Acide citrique (E330), arome naturel, stabilisant : gomme d'acacia, extrait de houblon",
    "description": "Boisson sans alcool à base de bière au jus de cerise griotte aromatisée cerise",
    "labels": [],
@@ -1198,8 +1175,7 @@
    "country": null,
    "price": null,
    "region": null,
-   "style": null,
-   "thumb": "img/cbbb7029daa415.webp"
+   "style": null
   },
   {
    "id": "off-4015533050688",
@@ -1700,7 +1676,7 @@
    "sugar": 6.5,
    "kcal": 30,
    "quantity": "250 ml",
-   "image": "https://images.openfoodfacts.org/images/products/308/021/605/3332/front_fr.139.400.jpg",
+   "image": "https://images.openfoodfacts.org/images/products/308/021/605/3332/front_fr.141.400.jpg",
    "ingredients": "Eau gazéifiée (eau, CO2), sucre, MALT D'ORGE, BLE, sirop de glucose, MALT DE BLE, extrait de houblon, arome naturel, acidifiant acide citrique (E330), antioxydant : acide ascorbique",
    "description": "Panaché",
    "labels": [],
@@ -1732,8 +1708,7 @@
    "country": null,
    "price": null,
    "region": null,
-   "style": null,
-   "thumb": "img/47550e00064080.webp"
+   "style": null
   },
   {
    "id": "off-3148592010650",
@@ -1956,27 +1931,12 @@
      "quantity": "50 cl",
      "container": "Canette",
      "barcode": "3760192490054"
-    },
-    {
-     "quantity": "1 L",
-     "container": "Bouteille en verre",
-     "barcode": "3760192497701"
-    },
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3760192499095"
     }
    ],
    "barcodes": [
-    "3760192490054",
-    "3760192497701",
-    "3760192499095"
+    "3760192490054"
    ],
    "country": null,
-   "price": null,
-   "region": null,
-   "style": null,
    "thumb": "img/a4502a0080b0f1.webp"
   },
   {
@@ -2236,10 +2196,7 @@
     "organic",
     "eu-organic",
     "ab-agriculture-biologique",
-    "vegan",
-    "no-gluten",
-    "fr-bio-01",
-    "fr-bio-15"
+    "no-gluten"
    ],
    "origin": "Germany",
    "popularity": 17,
@@ -2258,62 +2215,8 @@
     "3770010589648",
     "3770010589150",
     "3770008826021",
-    "0634158661976",
     "3770019234020",
-    "0645760637747",
-    "3770018463032",
-    "3760343150004",
-    "0652733353771",
-    "3770025500027",
-    "3770015456129",
-    "3770018227078",
-    "0652733539083",
-    "3770015551107",
-    "3770018227320",
-    "3770032153124",
-    "3770008826014",
-    "3770010589037",
-    "3770013379000",
-    "3770013379017",
-    "4062139000081",
-    "5032722315372",
-    "3770013992087",
-    "3770013992070",
-    "3770015303010",
-    "3770008826106",
-    "3770017914009",
-    "3701407703842",
-    "0705632712603",
-    "3760198250522",
-    "3770003933182",
-    "3770006064203",
-    "3770008074019",
-    "0705632712665",
-    "0263350026575",
-    "3760198250454",
-    "3770010589068",
-    "3760198250492",
-    "3770010589365",
-    "3770008074033",
-    "3760198250478",
-    "0634438507383",
-    "0710535417548",
-    "0722430140179",
-    "9351850000018",
-    "4062139000104",
-    "0628176161006",
-    "5430000619097",
-    "3770013582011",
-    "3770013582004",
-    "0652733082190",
-    "0703158263227",
-    "7350039933095",
-    "8437020328265",
-    "3760269850545",
-    "3770014547071",
-    "3770019274026",
-    "0779998826021",
-    "3770018463001"
+    "0645760637747"
    ],
    "country": "Allemagne",
    "price": null,
@@ -3052,8 +2955,7 @@
    ],
    "barcodes": [
     "0851861006126",
-    "0851861006096",
-    "0851861006188"
+    "0851861006096"
    ],
    "country": null,
    "price": null,
@@ -3406,11 +3308,6 @@
    "source": "off",
    "formats": [
     {
-     "quantity": "75 cl",
-     "container": null,
-     "barcode": "4015533031212"
-    },
-    {
      "quantity": null,
      "container": null,
      "barcode": "4015533047589"
@@ -3420,8 +3317,7 @@
     "4015533047589",
     "4015533058929",
     "4015533034817",
-    "4015533058943",
-    "4015533031212"
+    "4015533058943"
    ],
    "country": null,
    "price": null,
@@ -4946,6 +4842,7 @@
    "labels": [
     "organic",
     "eu-organic",
+    "fr-bio-01",
     "ab-agriculture-biologique"
    ],
    "origin": null,
@@ -4960,9 +4857,8 @@
    ],
    "barcodes": [
     "3770010589426",
-    "3770010589907",
-    "3770010589808",
-    "3770010589204"
+    "3770018145051",
+    "3770010589907"
    ],
    "country": null,
    "price": null,
@@ -5157,7 +5053,7 @@
    "sugar": 0,
    "kcal": 15,
    "quantity": "3000 ml",
-   "image": "https://images.openfoodfacts.org/images/products/308/021/605/5725/front_fr.131.400.jpg",
+   "image": "https://images.openfoodfacts.org/images/products/308/021/605/5725/front_fr.138.400.jpg",
    "ingredients": "Eau, MALT D'ORGE, CO2, arome naturel, extrait de houblon",
    "description": "Bière blonde aromatisée sans alcool",
    "labels": [],
@@ -5205,8 +5101,7 @@
    "country": null,
    "price": null,
    "region": null,
-   "style": null,
-   "thumb": "img/a32fbd05f10245.webp"
+   "style": null
   },
   {
    "id": "off-8714800014434",
@@ -5641,21 +5536,12 @@
      "quantity": "1 L",
      "container": "Bouteille plastique",
      "barcode": "5600787049114"
-    },
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "5600787454208"
     }
    ],
    "barcodes": [
-    "5600787049114",
-    "5600787454208"
+    "5600787049114"
    ],
    "country": null,
-   "price": null,
-   "region": null,
-   "style": null,
    "thumb": "img/265d3ed3cbd18b.webp"
   },
   {
@@ -5813,41 +5699,6 @@
    "thumb": "img/61ebc767037510.webp"
   },
   {
-   "id": "off-3770018145051",
-   "barcode": "3770018145051",
-   "name": "Kombucha Citron",
-   "brand": "NOKO",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4.5,
-   "kcal": 22,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/377/001/814/5051/front_fr.3.400.jpg",
-   "ingredients": "94,8% kombucha, jus de citron 4,4%, dioxyde de carbone, jus de gingembre 0.25%",
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic",
-    "fr-bio-01",
-    "ab-agriculture-biologique"
-   ],
-   "origin": null,
-   "popularity": 6,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3770018145051"
-    }
-   ],
-   "barcodes": [
-    "3770018145051"
-   ],
-   "country": null,
-   "thumb": "img/becfb0c9b2ba0d.webp"
-  },
-  {
    "id": "off-7629999025646",
    "barcode": "7629999025646",
    "name": "Urban kombucha thé vert & gingembre",
@@ -5878,38 +5729,6 @@
    ],
    "country": null,
    "thumb": "img/f1c40b789f25ec.webp"
-  },
-  {
-   "id": "off-5060587580451",
-   "barcode": "5060587580451",
-   "name": "Kombucha Gingembre",
-   "brand": "No 1 Living",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 0,
-   "kcal": 10,
-   "quantity": "330 ml",
-   "image": "https://images.openfoodfacts.org/images/products/506/058/758/0451/front_en.21.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "vegan"
-   ],
-   "origin": null,
-   "popularity": 6,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "33 cl",
-     "container": null,
-     "barcode": "5060587580451"
-    }
-   ],
-   "barcodes": [
-    "5060587580451"
-   ],
-   "country": null,
-   "thumb": "img/7e8e261913aeb2.webp"
   },
   {
    "id": "off-8006890628579",
@@ -6675,13 +6494,9 @@
     }
    ],
    "barcodes": [
-    "3760266660932",
-    "3760266660802"
+    "3760266660932"
    ],
    "country": "France",
-   "price": null,
-   "region": null,
-   "style": null,
    "thumb": "img/07d85529488ab3.webp"
   },
   {
@@ -6807,7 +6622,7 @@
    "kcal": 16,
    "quantity": null,
    "image": "https://images.openfoodfacts.org/images/products/376/023/918/4724/front_fr.3.400.jpg",
-   "ingredients": "Kombucha 100% (eau filtrée, culture de kombucha* 5%, sucre de canne blond* 5%, the vert*, thé noir*). *Ingrédients issus de l'Agriculture Biologique",
+   "ingredients": null,
    "description": null,
    "labels": [
     "organic",
@@ -6825,13 +6640,9 @@
     }
    ],
    "barcodes": [
-    "3760239184724",
-    "3760239184731"
+    "3760239184724"
    ],
    "country": null,
-   "price": null,
-   "region": null,
-   "style": null,
    "thumb": "img/9f4a3a2c149730.webp"
   },
   {
@@ -6986,77 +6797,6 @@
    "region": null,
    "style": null,
    "thumb": "img/140a068d1f9114.webp"
-  },
-  {
-   "id": "off-0633710760706",
-   "barcode": "0633710760706",
-   "name": "Kombucha gingembre framboise",
-   "brand": "Goodsy",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 3.6,
-   "kcal": 14,
-   "quantity": "330 mL",
-   "image": "https://images.openfoodfacts.org/images/products/063/371/076/0706/front_fr.3.400.jpg",
-   "ingredients": "Eau filtrée, Kombucha (thé noir* fermenté, sucre de canne* et culture bactérienne vivante et levure*), Jus de gingembre*, Framboisier*. *Biologique Peut contenir des traces d'alcool suite à la fermentation.",
-   "description": null,
-   "labels": [],
-   "origin": null,
-   "popularity": 5,
-   "source": "off",
-   "region": "Nord",
-   "style": "Kombucha",
-   "price": null,
-   "note": null,
-   "retailers": [
-    "Sanzalc"
-   ],
-   "formats": [
-    {
-     "quantity": "33 cl",
-     "container": null,
-     "barcode": "0633710760706"
-    }
-   ],
-   "barcodes": [
-    "0633710760706"
-   ],
-   "country": "France",
-   "thumb": "img/2f18569bc2b569.webp"
-  },
-  {
-   "id": "off-3760192490740",
-   "barcode": "3760192490740",
-   "name": "Kombucha Citron",
-   "brand": "Biogroupe",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 2.5,
-   "kcal": 11,
-   "quantity": "500 ml",
-   "image": "https://images.openfoodfacts.org/images/products/376/019/249/0740/front_en.43.400.jpg",
-   "ingredients": "98,5% Karma Kombucha  (eau filtrée , sucre de canne blond*du Paraguay , thé noir du Kerala, culture de kombucha*), jus de citron*, extrait de citron*",
-   "description": "Thé fermenté 100% bio et naturellement gazeux",
-   "labels": [
-    "organic",
-    "eu-organic",
-    "ab-agriculture-biologique"
-   ],
-   "origin": "Brésil, France",
-   "popularity": 5,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "50 cl",
-     "container": "Bouteille en verre",
-     "barcode": "3760192490740"
-    }
-   ],
-   "barcodes": [
-    "3760192490740"
-   ],
-   "country": "France",
-   "thumb": "img/34e74ec96374e4.webp"
   },
   {
    "id": "off-8410525149801",
@@ -7858,8 +7598,7 @@
     }
    ],
    "barcodes": [
-    "3760266660208",
-    "3760266660543"
+    "3760266660208"
    ],
    "country": "France",
    "shopUrls": {
@@ -8092,6 +7831,10 @@
    "origin": null,
    "popularity": 4,
    "source": "off",
+   "region": "Nord",
+   "style": "Kombucha",
+   "price": null,
+   "note": null,
    "formats": [
     {
      "quantity": null,
@@ -8102,7 +7845,7 @@
    "barcodes": [
     "0633710760683"
    ],
-   "country": null,
+   "country": "France",
    "thumb": "img/9eca7e77b3d251.webp"
   },
   {
@@ -8205,86 +7948,6 @@
    ],
    "country": null,
    "thumb": "img/6235e2d17ec5c2.webp"
-  },
-  {
-   "id": "off-3760192490504",
-   "barcode": "3760192490504",
-   "name": "Botanik gingembre et hibiscus",
-   "brand": "Karma",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 8,
-   "kcal": 36,
-   "quantity": "500 ml",
-   "image": "https://images.openfoodfacts.org/images/products/376/019/249/0504/front_fr.27.400.jpg",
-   "ingredients": "88 % d'extraction de gingembre* et hibiscus* (eau, une belle racine de gingembre frais* (7%), hibiscus* (1,2%), sucre de canne*, jus de citron*. \n*ingrédient issu de l'agriculture biologique. \nSouligné: Commerce Equitable contrôlé",
-   "description": "Boisson Gingembre et hibiscus Énergie",
-   "labels": [
-    "organic",
-    "eu-organic",
-    "fr-bio-01",
-    "ab-agriculture-biologique"
-   ],
-   "origin": "Bretagne, Erquy, France",
-   "popularity": 4,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "50 cl",
-     "container": "Bouteille en verre",
-     "barcode": "3760192490504"
-    }
-   ],
-   "barcodes": [
-    "3760192490504"
-   ],
-   "country": "France",
-   "thumb": "img/d1c4fb36528934.webp"
-  },
-  {
-   "id": "off-3770010589389",
-   "barcode": "3770010589389",
-   "name": "Kombucha Hibiscus Myrtille",
-   "brand": "Jubiles",
-   "cat": "kombucha",
-   "abv": 0.5,
-   "sugar": 3.5,
-   "kcal": 14,
-   "quantity": "75 cl",
-   "image": "https://images.openfoodfacts.org/images/products/377/001/058/9389/front_fr.49.400.jpg",
-   "ingredients": "Eau filtrée, culture de kombucha, sucre blond de canne, thé vert Sencha*, thé noir Pu'er*, infusion de fleur d'hibiscus, jus de myrtille.\n\n* : Ingrédients issus de l'agriculture biologique.\nSoulignés : ingrédients issus du commerce équitable.\n\nLe kombucha peut présenter des traces d'alcool (< 1%",
-   "description": "Boisson fermentée sans alcool",
-   "labels": [
-    "organic",
-    "eu-organic",
-    "fr-bio-01",
-    "ab-agriculture-biologique"
-   ],
-   "origin": "France, Ile-de-France",
-   "popularity": 4,
-   "source": "off",
-   "region": "Toulouse",
-   "style": "Kombucha",
-   "price": null,
-   "note": null,
-   "formats": [
-    {
-     "quantity": "25 cl",
-     "container": "Bouteille",
-     "barcode": "3770010589075"
-    },
-    {
-     "quantity": "75 cl",
-     "container": "Bouteille plastique",
-     "barcode": "3770010589389"
-    }
-   ],
-   "barcodes": [
-    "3770010589389",
-    "3770010589075"
-   ],
-   "country": "France",
-   "thumb": "img/91978a8c0bbe25.webp"
   },
   {
    "id": "off-3080216058405",
@@ -9474,21 +9137,12 @@
      "quantity": null,
      "container": "Canette",
      "barcode": "5060593390433"
-    },
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "9340784003974"
     }
    ],
    "barcodes": [
-    "5060593390433",
-    "9340784003974"
+    "5060593390433"
    ],
    "country": null,
-   "price": null,
-   "region": null,
-   "style": null,
    "thumb": "img/843103a7fd55a8.webp"
   },
   {
@@ -9557,11 +9211,6 @@
      "barcode": "3770006064098"
     },
     {
-     "quantity": "75 cl",
-     "container": null,
-     "barcode": "3770006064159"
-    },
-    {
      "quantity": "1 L",
      "container": "Bouteille en verre",
      "barcode": "3770006064265"
@@ -9569,8 +9218,7 @@
    ],
    "barcodes": [
     "3770006064265",
-    "3770006064098",
-    "3770006064159"
+    "3770006064098"
    ],
    "country": "France",
    "price": null,
@@ -9659,8 +9307,7 @@
    "labels": [
     "organic",
     "eu-organic",
-    "ab-agriculture-biologique",
-    "fr-bio-01"
+    "ab-agriculture-biologique"
    ],
    "origin": "Carquefou, France, Loire Atlantique",
    "popularity": 3,
@@ -9673,13 +9320,9 @@
     }
    ],
    "barcodes": [
-    "3770010589723",
-    "3770010589631"
+    "3770010589723"
    ],
    "country": "France",
-   "price": null,
-   "region": null,
-   "style": null,
    "thumb": "img/d9885bc1eee57a.webp"
   },
   {
@@ -9850,21 +9493,12 @@
      "quantity": "75 cl",
      "container": null,
      "barcode": "3760011137535"
-    },
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3760011134589"
     }
    ],
    "barcodes": [
-    "3760011137535",
-    "3760011134589"
+    "3760011137535"
    ],
    "country": null,
-   "price": null,
-   "region": null,
-   "style": null,
    "thumb": "img/7636a32eeb1daf.webp"
   },
   {
@@ -9911,257 +9545,6 @@
    "region": null,
    "style": null,
    "thumb": "img/33bccc4750fed1.webp"
-  },
-  {
-   "id": "off-3760192492355",
-   "barcode": "3760192492355",
-   "name": "Kombucha Triogy yucu curcuma Gingembre",
-   "brand": "Karma",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 2.5,
-   "kcal": 11,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/376/019/249/2355/front_fr.20.400.jpg",
-   "ingredients": "Karma Kombucha* (filtered water, blond cane sugar, green GINGER JUICE AND TANGERINE EXTRACT, UNPASTEURIZED tea, kombucha culture*), 0,7% tumeric juice*, 0,4% ginger juice*, tangerine extract, selected live culture, carbon-dioxide gas resulting from fermentation. Contains traces of alcohol (&lt;1,2% vol.). *100% of the agricultural ingredients are organic. Underlined: Fair trade controlled according to Fair for Life and Demeter-certified biodynamic: 98% of total agricultural ingredients.",
-   "description": null,
-   "labels": [
-    "organic",
-    "biodynamic-agriculture"
-   ],
-   "origin": null,
-   "popularity": 3,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": "Bouteille",
-     "barcode": "3760192492355"
-    }
-   ],
-   "barcodes": [
-    "3760192492355"
-   ],
-   "country": null,
-   "thumb": "img/f590d69f7c6e77.webp"
-  },
-  {
-   "id": "off-3770012647032",
-   "barcode": "3770012647032",
-   "name": "Kombucha Verveine Fleur d'oranger",
-   "brand": "Vivant",
-   "cat": "kombucha",
-   "abv": 0,
-   "sugar": 2.6,
-   "kcal": 12,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/377/001/264/7032/front_fr.9.400.jpg",
-   "ingredients": "Eau purifiée, verveine bio, sucre de canne non raffiné bio, culture symbiotique de kombucha, eau de fleur d'oranger bio",
-   "description": "Kombucha Verveine Fleur d'oranger",
-   "labels": [
-    "organic",
-    "eu-organic"
-   ],
-   "origin": "Paris",
-   "popularity": 3,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3770012647032"
-    }
-   ],
-   "barcodes": [
-    "3770012647032"
-   ],
-   "country": "France",
-   "thumb": "img/992132ef2f38e2.webp"
-  },
-  {
-   "id": "off-3770017807066",
-   "barcode": "3770017807066",
-   "name": "Kombucha aux feuilles de framboisier",
-   "brand": "Archipel",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 2.4,
-   "kcal": 13,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/377/001/780/7066/front_fr.12.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic"
-   ],
-   "origin": null,
-   "popularity": 3,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3770017807066"
-    }
-   ],
-   "barcodes": [
-    "3770017807066"
-   ],
-   "region": null,
-   "style": null,
-   "note": null,
-   "price": "4,50 €",
-   "sourceUrl": "https://www.sanzalc.com",
-   "retailers": [
-    "Gueule de Joie",
-    "Sanzalc"
-   ],
-   "country": null,
-   "thumb": "img/be99f8fe58c934.webp"
-  },
-  {
-   "id": "off-3770028356072",
-   "barcode": "3770028356072",
-   "name": "Kombucha",
-   "brand": "Kombuch'alpes",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 0.5,
-   "kcal": 0.9,
-   "quantity": "33 cl",
-   "image": "https://images.openfoodfacts.org/images/products/377/002/835/6072/front_fr.3.400.jpg",
-   "ingredients": "100% FRANÇAIS : Eau, jus pomme coing de la Drôme* (15%), culture de kombucha* (15%), sucre** de betterave* français, verveine*, épilobe* Ingrédients issus de l'agriculture biologique **Intégralement consommé par la fermentation",
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic",
-    "fr-bio-01",
-    "fr-bio-10"
-   ],
-   "origin": null,
-   "popularity": 3,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "33 cl",
-     "container": null,
-     "barcode": "3770028356072"
-    },
-    {
-     "quantity": "75 cl",
-     "container": null,
-     "barcode": "3770028356041"
-    }
-   ],
-   "barcodes": [
-    "3770028356072",
-    "3770028356041"
-   ],
-   "country": null,
-   "price": null,
-   "region": null,
-   "style": null,
-   "thumb": "img/89bd316ad403ef.webp"
-  },
-  {
-   "id": "off-6111273750067",
-   "barcode": "6111273750067",
-   "name": "Kombucha Earlgrey BIO Kabe",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": null,
-   "kcal": null,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/611/127/375/0067/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "bio"
-   ],
-   "origin": null,
-   "popularity": 3,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "35 cl",
-     "container": null,
-     "barcode": "6111273750067"
-    }
-   ],
-   "barcodes": [
-    "6111273750067"
-   ],
-   "country": null
-  },
-  {
-   "id": "off-3760269850361",
-   "barcode": "3760269850361",
-   "name": "Vive Kombucha Orange Pomme non pasteurisé",
-   "brand": "Kyo",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 3.1,
-   "kcal": 15,
-   "quantity": "50 cl",
-   "image": "https://images.openfoodfacts.org/images/products/376/026/985/0361/front_fr.14.400.jpg",
-   "ingredients": "BOISSON FERMENTÉE, GAZEUSE,À BASE DE THÉ VERT, À LA POMME ET À L'ORANGE, BIOLOGIQUE \r\nIngrédients : Kombucha (eau, culture de kombucha 95% (bactéries et levure (dont bêta-glucanes de levures (Saccharomyces cerevisiae)), sucre de canne blond non raffiné* 4,8%, thé vert Sencha* 0,5%), jus de pomme* 1,5%, Jus  d'orange* 1,5%, jus de carotte* (jus de carotte, jus de citron&quot;, antioxydant : acide ascorbique), arôme naturel d'orange*, dioxyde de carbone. *Issu de l'agriculture biologique. Produit non pasteurisé.",
-   "description": "KYO Vive",
-   "labels": [
-    "organic",
-    "eu-organic",
-    "fr-bio-01"
-   ],
-   "origin": "Strasbourg",
-   "popularity": 3,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "50 cl",
-     "container": "Bouteille en verre",
-     "barcode": "3760269850361"
-    }
-   ],
-   "barcodes": [
-    "3760269850361"
-   ],
-   "country": null,
-   "thumb": "img/1d2613c41c3b0a.webp"
-  },
-  {
-   "id": "off-3770015456075",
-   "barcode": "3770015456075",
-   "name": "Jasberry Jasmin Framboise",
-   "brand": "Loven",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 2.9,
-   "kcal": 19,
-   "quantity": "75cl",
-   "image": "https://images.openfoodfacts.org/images/products/377/001/545/6075/front_fr.11.400.jpg",
-   "ingredients": "Eau filtrée, notre culture de kombucha, sucre de canne blond du Brésil, thé vert jasmin de Chine, purée de framboise (2,3%).",
-   "description": null,
-   "labels": [
-    "no-gluten",
-    "organic",
-    "eu-organic",
-    "ab-agriculture-biologique"
-   ],
-   "origin": "China, Brazil",
-   "popularity": 3,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "75 cl",
-     "container": null,
-     "barcode": "3770015456075"
-    }
-   ],
-   "barcodes": [
-    "3770015456075"
-   ],
-   "country": null,
-   "thumb": "img/1f2c93e0b879f8.webp"
   },
   {
    "id": "off-8410283312042",
@@ -11286,16 +10669,16 @@
   {
    "id": "off-3250393007705",
    "barcode": "3250393007705",
-   "name": "Rosé",
+   "name": "Boisson a base de vin rosé desalcoolisé",
    "brand": "Expert Club",
    "cat": "vin",
-   "abv": null,
+   "abv": 0.4,
    "sugar": 1.1,
-   "kcal": 14,
-   "quantity": "75 cl",
+   "kcal": 11.6,
+   "quantity": "750 ml",
    "image": "https://images.openfoodfacts.org/images/products/325/039/300/7705/front_en.4.400.jpg",
-   "ingredients": "Vin de France désalcoolisé rosé ( dont sulfites), sirop de sucre, arômes naturels, arôme, agent stabilisateur: gomme arabique. Peut être mis en bouteille sous atmosphère protectrice.",
-   "description": null,
+   "ingredients": "Vin désalcoolisé ( dont sulfites), sirop de sucre, arômes naturels, arôme, agent stabilisateur : gomme arabique. Peut être mis en bouteille sous atmosphère protectrice",
+   "description": "Boisson aromatisee a base de vin desalcoolise rose",
    "labels": [],
    "origin": null,
    "popularity": 2,
@@ -11443,6 +10826,35 @@
    "thumb": "img/de353b53105927.webp"
   },
   {
+   "id": "off-3221580064108",
+   "barcode": "3221580064108",
+   "name": "X Zero",
+   "brand": "Ackerman",
+   "cat": "vin",
+   "abv": null,
+   "sugar": null,
+   "kcal": 26,
+   "quantity": "75 cl",
+   "image": "https://images.openfoodfacts.org/images/products/322/158/006/4108/front_fr.3.400.jpg",
+   "ingredients": "Vin désalcoolisé, gaz carbonique, jus de raisin concentré, antioxygène : anhydride sulfureux, conservateurs : sorbate de potassium, benzoate de sodium et acide citrique.",
+   "description": null,
+   "labels": [],
+   "origin": null,
+   "popularity": 2,
+   "source": "off",
+   "formats": [
+    {
+     "quantity": "75 cl",
+     "container": null,
+     "barcode": "3221580064108"
+    }
+   ],
+   "barcodes": [
+    "3221580064108"
+   ],
+   "country": null
+  },
+  {
    "id": "off-3760251405135",
    "barcode": "3760251405135",
    "name": "Le Nouveau Rouge",
@@ -11556,7 +10968,7 @@
    "sugar": null,
    "kcal": null,
    "quantity": "75 cl",
-   "image": "https://images.openfoodfacts.org/images/products/350/061/017/9365/front_en.7.400.jpg",
+   "image": "https://images.openfoodfacts.org/images/products/350/061/017/9365/front_en.13.400.jpg",
    "ingredients": null,
    "description": null,
    "labels": [],
@@ -11671,8 +11083,8 @@
   {
    "id": "off-3770010589471",
    "barcode": "3770010589471",
-   "name": "Vivant Kombucha Fraise & Basilic",
-   "brand": "Jubilés du",
+   "name": "Kombucha Fraise & Basilic",
+   "brand": "Jubilés du vivant",
    "cat": "kombucha",
    "abv": 1.2,
    "sugar": 3.5,
@@ -11690,6 +11102,10 @@
    "origin": null,
    "popularity": 2,
    "source": "off",
+   "region": "Toulouse",
+   "style": "Kombucha",
+   "price": null,
+   "note": null,
    "formats": [
     {
      "quantity": "1 L",
@@ -11700,7 +11116,7 @@
    "barcodes": [
     "3770010589471"
    ],
-   "country": null,
+   "country": "France",
    "thumb": "img/da94ca8ef2a30b.webp"
   },
   {
@@ -11801,11 +11217,6 @@
      "barcode": "3770006064067"
     },
     {
-     "quantity": "33 cl",
-     "container": "Canette",
-     "barcode": "3770006064425"
-    },
-    {
      "quantity": "1 L",
      "container": "Bouteille en verre",
      "barcode": "3770006064319"
@@ -11813,8 +11224,7 @@
    ],
    "barcodes": [
     "3770006064067",
-    "3770006064319",
-    "3770006064425"
+    "3770006064319"
    ],
    "country": "France",
    "price": null,
@@ -12190,13 +11600,9 @@
     }
    ],
    "barcodes": [
-    "3770006135798",
-    "0627843574545"
+    "3770006135798"
    ],
-   "country": null,
-   "price": null,
-   "region": null,
-   "style": null
+   "country": null
   },
   {
    "id": "off-5060587580789",
@@ -12386,603 +11792,6 @@
    ],
    "country": null,
    "thumb": "img/e43d5a6e688dca.webp"
-  },
-  {
-   "id": "off-3266191040103",
-   "barcode": "3266191040103",
-   "name": "Kombucha Curcuma-Gingembre",
-   "brand": "La Vie Claire",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4,
-   "kcal": 16,
-   "quantity": "1 l",
-   "image": "https://images.openfoodfacts.org/images/products/326/619/104/0103/front_fr.19.400.jpg",
-   "ingredients": "Kombucha 99,2% (eau filtrée, culture de kombucha*, sucre de canne blond*, thé vert* 0,4%), jus de curcuma* 0,4%, jus de gingembre* 0,4%",
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic",
-    "fr-bio-01",
-    "ab-agriculture-biologique"
-   ],
-   "origin": "sucre de canne blond du Paraguay, thé vert du Laos, Provence",
-   "popularity": 2,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "1 L",
-     "container": "Bouteille en verre",
-     "barcode": "3266191040103"
-    }
-   ],
-   "barcodes": [
-    "3266191040103"
-   ],
-   "country": "France",
-   "thumb": "img/1dd661dc27503a.webp"
-  },
-  {
-   "id": "off-3701091701360",
-   "barcode": "3701091701360",
-   "name": "Kombucha",
-   "brand": "NaturéO",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 3.5,
-   "kcal": 14,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/370/109/170/1360/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [],
-   "origin": null,
-   "popularity": 2,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3701091701360"
-    }
-   ],
-   "barcodes": [
-    "3701091701360"
-   ],
-   "country": null,
-   "thumb": "img/26a3980e562242.webp"
-  },
-  {
-   "id": "off-3760255416304",
-   "barcode": "3760255416304",
-   "name": "Kali kombucha",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 3,
-   "kcal": 14,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/376/025/541/6304/front_fr.15.400.jpg",
-   "ingredients": "Alcool 0% Kombucha* (eau filtrée, culture de kombucha*, mélange de thés* 0.4%, sucre de canne blond* (en partie résorbé par la fermentation), houblons* (citra), levure Safale S04",
-   "description": null,
-   "labels": [
-    "no-gluten",
-    "organic",
-    "eu-organic",
-    "ab-agriculture-biologique"
-   ],
-   "origin": null,
-   "popularity": 2,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3760255416304"
-    }
-   ],
-   "barcodes": [
-    "3760255416304",
-    "3770008074002"
-   ],
-   "country": null,
-   "price": null,
-   "region": null,
-   "style": null,
-   "thumb": "img/f565c4ea77a78a.webp"
-  },
-  {
-   "id": "off-0633710760720",
-   "barcode": "0633710760720",
-   "name": "Kombucha framboise-menthe et astragale",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 2.9,
-   "kcal": 13,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/063/371/076/0720/front_fr.3.400.jpg",
-   "ingredients": "Eau filtrée, thé noir, sucre, culture de Kombucha, purée de framboise, astragale, menthe, gaz carbonique.",
-   "description": null,
-   "labels": [],
-   "origin": null,
-   "popularity": 2,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "0633710760720"
-    }
-   ],
-   "barcodes": [
-    "0633710760720"
-   ],
-   "country": null,
-   "thumb": "img/134371fd2f1ca9.webp"
-  },
-  {
-   "id": "off-3760266661205",
-   "barcode": "3760266661205",
-   "name": "Kombucha Bio Mangue Fruit de la Passion",
-   "brand": "R",
-   "cat": "kombucha",
-   "abv": 0.5,
-   "sugar": 2.9,
-   "kcal": 12,
-   "quantity": "33 cl",
-   "image": "https://images.openfoodfacts.org/images/products/376/026/666/1205/front_en.3.400.jpg",
-   "ingredients": "Kombucha (eau filtrée, thé vert Sencha*, sucre de canne blond*, culture de Kombucha), jus de fruits de la passion*, purée de mangue*, arôme naturel de mangue, dioxyde de carbone. *Ingrédients issus de l'Agriculture Biologique.",
-   "description": "Boisson fermentée, gazeuse, à base de thé vert, à la mangue et au fruit de la passion, pasteurisée, biologique",
-   "labels": [
-    "organic",
-    "eu-organic",
-    "fr-bio-01",
-    "bio"
-   ],
-   "origin": "France, China, Colombia, Peru, Fabriqué par Bio Brasseurs",
-   "popularity": 2,
-   "source": "off",
-   "region": null,
-   "style": null,
-   "price": null,
-   "note": null,
-   "retailers": [
-    "Sanzalc"
-   ],
-   "formats": [
-    {
-     "quantity": "33 cl",
-     "container": null,
-     "barcode": "3760266661205"
-    }
-   ],
-   "barcodes": [
-    "3760266661205"
-   ],
-   "country": "France"
-  },
-  {
-   "id": "off-0627843565758",
-   "barcode": "0627843565758",
-   "name": "Kombucha (Ginger)",
-   "brand": "Pur",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 2.8,
-   "kcal": 11,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/062/784/356/5758/front_fr.4.400.jpg",
-   "ingredients": "Eau filtrée, sucre de canne évaporé% culture de kombuchà, jus de gingembre frais* , thé Sencha*, thé noir*.",
-   "description": null,
-   "labels": [
-    "organic"
-   ],
-   "origin": null,
-   "popularity": 2,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "0627843565758"
-    }
-   ],
-   "barcodes": [
-    "0627843565758"
-   ],
-   "country": null,
-   "thumb": "img/cfdfb1ae782b7c.webp"
-  },
-  {
-   "id": "off-3760192490412",
-   "barcode": "3760192490412",
-   "name": "Kombucha Green Tea (12)",
-   "brand": "Karma",
-   "cat": "kombucha",
-   "abv": 1.2,
-   "sugar": 2.5,
-   "kcal": 11,
-   "quantity": "500 ml",
-   "image": "https://images.openfoodfacts.org/images/products/376/019/249/0412/front_fr.13.400.jpg",
-   "ingredients": "Kombucha* (acqua filtrata, zucchero di canna biondo, tè verde*, coltura di kombucha*), fermento selezionato, anidride carbonica derivante dalla fermentazione",
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic",
-    "biodynamic-agriculture",
-    "fr-bio-01"
-   ],
-   "origin": null,
-   "popularity": 2,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "50 cl",
-     "container": "Bouteille",
-     "barcode": "3760192490412"
-    }
-   ],
-   "barcodes": [
-    "3760192490412"
-   ],
-   "country": null,
-   "thumb": "img/477229a41ee37b.webp"
-  },
-  {
-   "id": "off-3760266660222",
-   "barcode": "3760266660222",
-   "name": "Kombucha Bio Gingembre Curcuma",
-   "brand": "R",
-   "cat": "kombucha",
-   "abv": 0.5,
-   "sugar": 2.2,
-   "kcal": 11,
-   "quantity": "33 cl",
-   "image": "https://images.openfoodfacts.org/images/products/376/026/666/0222/front_fr.16.400.jpg",
-   "ingredients": "Kombucha (eau filtrée, sucre de canne blond*, thé vert Sencha*, culture de kombucha), jus de gingembre frais*, jus de curcuma frais*, dioxyde de carbone. *Ingrédients issus de l'Agriculture Biologique.",
-   "description": "Boisson fermentée, gazeuse, à base de thé vert, au gingembre et au curcuma, biologique",
-   "labels": [
-    "organic",
-    "eu-organic",
-    "fr-bio-01",
-    "bio"
-   ],
-   "origin": "China, Colombia, Peru, Fabriqué par Bio Brasseurs",
-   "popularity": 2,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "33 cl",
-     "container": null,
-     "barcode": "3760266660222"
-    },
-    {
-     "quantity": "75 cl",
-     "container": "Canette",
-     "barcode": "3760266660116"
-    }
-   ],
-   "barcodes": [
-    "3760266660222",
-    "3760266660116"
-   ],
-   "country": null,
-   "price": null,
-   "region": null,
-   "style": null
-  },
-  {
-   "id": "off-3770010589013",
-   "barcode": "3770010589013",
-   "name": "Kombucha betterave citron",
-   "brand": "Jubiles",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4,
-   "kcal": 18,
-   "quantity": "25 cL",
-   "image": "https://images.openfoodfacts.org/images/products/377/001/058/9013/front_fr.16.400.jpg",
-   "ingredients": "Eau filtrée, culture de kombucha, sucre blond de canne, thé vert Sencha, jus frais : jus de betterave ( 0,6%), jus de citron (0,2%)",
-   "description": "boisson fermentée à base de thé",
-   "labels": [
-    "organic",
-    "eu-organic",
-    "fr-bio-01",
-    "ab-agriculture-biologique"
-   ],
-   "origin": "France, Joinville-le-pont",
-   "popularity": 2,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "25 cl",
-     "container": "Bouteille",
-     "barcode": "3770010589013"
-    }
-   ],
-   "barcodes": [
-    "3770010589013"
-   ],
-   "country": "France",
-   "thumb": "img/113deb04992533.webp"
-  },
-  {
-   "id": "off-90280511",
-   "barcode": "90280511",
-   "name": "Cranberry",
-   "brand": "Carpe Diem",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4.5,
-   "kcal": 19,
-   "quantity": "0.5l",
-   "image": "https://images.openfoodfacts.org/images/products/000/009/028/0511/front_en.6.400.jpg",
-   "ingredients": "(F) KoHEUCHA. BOISSON GAZEUSE LA AVEC JUS OE CRANBERRY, THERH!OUEHENT PAUVRE EN CALORIES. ents : de tigne (eaa 'usne jus sucre de betterave, de de fruits variés (arona pomme, èxve de sUeau c de car - cultures de Kombucha et consene wvert au Ingré - préférence avant",
-   "description": null,
-   "labels": [],
-   "origin": null,
-   "popularity": 2,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "50 cl",
-     "container": null,
-     "barcode": "90280511"
-    }
-   ],
-   "barcodes": [
-    "90280511"
-   ],
-   "country": null,
-   "thumb": "img/8948b6c7c26451.webp"
-  },
-  {
-   "id": "off-5425016890479",
-   "barcode": "5425016890479",
-   "name": "Kombucha",
-   "brand": "Thylbert",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 0.2,
-   "kcal": 4,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/542/501/689/0479/front_fr.4.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [],
-   "origin": null,
-   "popularity": 2,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "5425016890479"
-    }
-   ],
-   "barcodes": [
-    "5425016890479"
-   ],
-   "country": null,
-   "thumb": "img/e79a8ced9278d7.webp"
-  },
-  {
-   "id": "off-3770013992001",
-   "barcode": "3770013992001",
-   "name": "Kombucha L'aventurier",
-   "brand": "Foliz",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4,
-   "kcal": 16,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/377/001/399/2001/front_fr.13.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [],
-   "origin": null,
-   "popularity": 2,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3770013992001"
-    }
-   ],
-   "barcodes": [
-    "3770013992001"
-   ],
-   "country": null,
-   "thumb": "img/93b00e62ec01c6.webp"
-  },
-  {
-   "id": "off-5407005240052",
-   "barcode": "5407005240052",
-   "name": "Kombucha Mango turmeric",
-   "brand": "Yugen",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 3.8,
-   "kcal": 15,
-   "quantity": "320ml",
-   "image": "https://images.openfoodfacts.org/images/products/540/700/524/0052/front_fr.3.400.jpg",
-   "ingredients": "Yugen Kombucha* (eau filtrée, cultures de kombucha, sucre de canne brut*, infusion*(thé vert*(0.2%), thé noir*(0.2%), mélisse*, bleuet*, piment*)) (95%), purée de mangue*(4%), jus de curcuma pressé*(1%) — *Agriculture biologique",
-   "description": "Yugen Kombucha Mango Turmeric",
-   "labels": [
-    "no-gluten",
-    "organic",
-    "eu-organic",
-    "vegan",
-    "be-bio-02"
-   ],
-   "origin": "Belgium",
-   "popularity": 2,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "32 cl",
-     "container": "Canette",
-     "barcode": "5407005240052"
-    }
-   ],
-   "barcodes": [
-    "5407005240052"
-   ],
-   "country": "Belgique",
-   "thumb": "img/b8bdca1ad0f030.webp"
-  },
-  {
-   "id": "off-3770006064289",
-   "barcode": "3770006064289",
-   "name": "Kombucha Thé vert-Thé Pu'erh",
-   "brand": "Lökki",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4,
-   "kcal": 15.8,
-   "quantity": "1 l",
-   "image": "https://images.openfoodfacts.org/images/products/377/000/606/4289/front_fr.23.400.jpg",
-   "ingredients": "Kombucha Lökki (100%) : Eau filtrée, culture de kombucha*, sucre de canne blond du Paraguay*, thé Pu'erh de Chine* (0,30%), thé vert Phongsaly du Laos* (0,20%).",
-   "description": "Kombucha Thé Vert Thé Pu'erh",
-   "labels": [
-    "organic",
-    "eu-organic",
-    "fr-bio-01",
-    "biopartenaire",
-    "ab-agriculture-biologique"
-   ],
-   "origin": "China, Laos, Paraguay, Cavaillon, France, Provence",
-   "popularity": 2,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "33 cl",
-     "container": "Bouteille en verre",
-     "barcode": "3770006064081"
-    },
-    {
-     "quantity": "1 L",
-     "container": "Bouteille en verre",
-     "barcode": "3770006064289"
-    }
-   ],
-   "barcodes": [
-    "3770006064289",
-    "3770006064081"
-   ],
-   "country": "France",
-   "price": null,
-   "region": null,
-   "style": null,
-   "thumb": "img/f84e68f9a967b1.webp"
-  },
-  {
-   "id": "off-5904730983006",
-   "barcode": "5904730983006",
-   "name": "Thé Kombucha Fleur de sureau",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 5.3,
-   "kcal": 22,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/590/473/098/3006/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [],
-   "origin": null,
-   "popularity": 2,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "5904730983006"
-    }
-   ],
-   "barcodes": [
-    "5904730983006"
-   ],
-   "country": null,
-   "thumb": "img/bd2d6c16c73ad0.webp"
-  },
-  {
-   "id": "off-3770017914016",
-   "barcode": "3770017914016",
-   "name": "My-me kombucha",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 3.7,
-   "kcal": 16,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/377/001/791/4016/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "no-gluten"
-   ],
-   "origin": null,
-   "popularity": 2,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3770017914016"
-    }
-   ],
-   "barcodes": [
-    "3770017914016"
-   ],
-   "country": null,
-   "thumb": "img/93e08912a810d0.webp"
-  },
-  {
-   "id": "off-3760266660109",
-   "barcode": "3760266660109",
-   "name": "Kombucha Bio Original",
-   "brand": "R",
-   "cat": "kombucha",
-   "abv": 0.5,
-   "sugar": 2.2,
-   "kcal": 11,
-   "quantity": "75 cl",
-   "image": "https://images.openfoodfacts.org/images/products/376/026/666/0109/front_fr.17.400.jpg",
-   "ingredients": "Kombucha (eau filtrée, sucre de canne blond*, thé vert Sencha*, culture de kombucha), dioxyde de carbone. *Ingrédients issus de l'Agriculture Biologique.",
-   "description": "Boisson fermentée, gazeuse, à base de thé vert, biologique",
-   "labels": [
-    "organic",
-    "eu-organic",
-    "fr-bio-01",
-    "bio"
-   ],
-   "origin": "China, Colombia, Fabriqué par Bio Brasseurs",
-   "popularity": 2,
-   "source": "off",
-   "region": null,
-   "style": "Botanique",
-   "price": "25,50 €",
-   "note": null,
-   "formats": [
-    {
-     "quantity": "33 cl",
-     "container": null,
-     "barcode": "3760266660215"
-    },
-    {
-     "quantity": "75 cl",
-     "container": null,
-     "barcode": "3760266660109"
-    }
-   ],
-   "barcodes": [
-    "3760266660109",
-    "3760266660215"
-   ],
-   "country": null
   },
   {
    "id": "off-4012852001650",
@@ -15474,7 +14283,7 @@
    "sugar": 3.2,
    "kcal": 23.8,
    "quantity": "750 ml",
-   "image": "https://images.openfoodfacts.org/images/products/325/039/300/7682/front_fr.9.400.jpg",
+   "image": "https://images.openfoodfacts.org/images/products/325/039/300/7682/front_fr.14.400.jpg",
    "ingredients": "Vin désalcoolisé ( dont sulfites ), sirop de sucre, arômes naturels, arôme, agent stabilisateur : gomme arabique. Peut être mis en bouteille sous atmosphère protectrice",
    "description": "Boisson aromatisee a base de vin desalcoolise rouge",
    "labels": [],
@@ -15491,8 +14300,7 @@
    "barcodes": [
     "3250393007682"
    ],
-   "country": null,
-   "thumb": "img/19513ea96abda7.webp"
+   "country": null
   },
   {
    "id": "off-3770019694091",
@@ -16007,11 +14815,6 @@
      "barcode": "3770006064487"
     },
     {
-     "quantity": "33 cl",
-     "container": "Bouteille en verre",
-     "barcode": "3770006064463"
-    },
-    {
      "quantity": "1 L",
      "container": "Bouteille en verre",
      "barcode": "3770006064470"
@@ -16019,8 +14822,7 @@
    ],
    "barcodes": [
     "3770006064470",
-    "3770006064487",
-    "3770006064463"
+    "3770006064487"
    ],
    "country": null,
    "price": null,
@@ -16093,10 +14895,48 @@
    "thumb": "img/e4c6a89f2691ec.webp"
   },
   {
+   "id": "off-3760266660215",
+   "barcode": "3760266660215",
+   "name": "Kombucha Bio Original",
+   "brand": "R",
+   "cat": "kombucha",
+   "abv": 0.5,
+   "sugar": 2.2,
+   "kcal": 11,
+   "quantity": "33 cl",
+   "image": "https://images.openfoodfacts.org/images/products/376/026/666/0215/front_fr.49.400.jpg",
+   "ingredients": "Kombucha (eau filtrée, sucre de canne blond*, thé vert Sencha*, culture de kombucha), dioxyde de carbone. *Ingrédients issus de l'Agriculture Biologique.",
+   "description": "Boisson fermentée, gazeuse, à base de thé vert, biologique",
+   "labels": [
+    "organic",
+    "eu-organic",
+    "fr-bio-01",
+    "bio"
+   ],
+   "origin": "China, Colombia, Fabriqué par Bio Brasseurs",
+   "popularity": 1,
+   "source": "off",
+   "region": null,
+   "style": "Botanique",
+   "price": "25,50 €",
+   "note": null,
+   "formats": [
+    {
+     "quantity": "33 cl",
+     "container": null,
+     "barcode": "3760266660215"
+    }
+   ],
+   "barcodes": [
+    "3760266660215"
+   ],
+   "country": null
+  },
+  {
    "id": "off-3770010589112",
    "barcode": "3770010589112",
-   "name": "Kombucha",
-   "brand": "Jubiles",
+   "name": "Kombucha jubiles",
+   "brand": "Marque à préciser",
    "cat": "kombucha",
    "abv": null,
    "sugar": 3,
@@ -16106,11 +14946,7 @@
    "ingredients": "Kombucha Jubiles (infusion de the noir Pu'er 78%, culture de kombucha, sucre blond de canne*), infusion de menthe 6%* jus de citron vert 0,5%*. Ingrédients issus de l'agriculture biologique Thé et sucre issus du commerce équitable",
    "description": null,
    "labels": [
-    "organic",
-    "eu-organic",
-    "fair-trade-organic",
-    "fr-bio-01",
-    "ab-agriculture-biologique"
+    "organic"
    ],
    "origin": null,
    "popularity": 1,
@@ -16120,27 +14956,12 @@
      "quantity": "33 cl",
      "container": null,
      "barcode": "3770010589112"
-    },
-    {
-     "quantity": "75 cl",
-     "container": null,
-     "barcode": "3770010589327"
-    },
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3770010589358"
     }
    ],
    "barcodes": [
-    "3770010589112",
-    "3770010589327",
-    "3770010589358"
+    "3770010589112"
    ],
    "country": null,
-   "price": null,
-   "region": null,
-   "style": null,
    "thumb": "img/4a660bba02be8b.webp"
   },
   {
@@ -16563,13 +15384,9 @@
     }
    ],
    "barcodes": [
-    "0813513020140",
-    "3168930155409"
+    "0813513020140"
    ],
    "country": null,
-   "price": null,
-   "region": null,
-   "style": null,
    "thumb": "img/3dee8de8a8cf20.webp"
   },
   {
@@ -16664,21 +15481,12 @@
      "quantity": "33 cl",
      "container": null,
      "barcode": "3760266660239"
-    },
-    {
-     "quantity": "75 cl",
-     "container": null,
-     "barcode": "3760266660345"
     }
    ],
    "barcodes": [
-    "3760266660239",
-    "3760266660345"
+    "3760266660239"
    ],
-   "country": null,
-   "price": null,
-   "region": null,
-   "style": null
+   "country": null
   },
   {
    "id": "off-5600787049121",
@@ -16944,3406 +15752,6 @@
    ],
    "country": null,
    "thumb": "img/7a8ba4d738a81c.webp"
-  },
-  {
-   "id": "off-0645760903354",
-   "barcode": "0645760903354",
-   "name": "Kombucha Nature",
-   "brand": "L'eau à la bouche",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 3,
-   "kcal": 12,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/064/576/090/3354/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic",
-    "vegan",
-    "ab-agriculture-biologique"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "0645760903354"
-    }
-   ],
-   "barcodes": [
-    "0645760903354"
-   ],
-   "country": null,
-   "thumb": "img/9d6d0b685d600f.webp"
-  },
-  {
-   "id": "off-3770012647018",
-   "barcode": "3770012647018",
-   "name": "Kombucha Ceylan Gingembre",
-   "brand": "Vivant",
-   "cat": "kombucha",
-   "abv": 0,
-   "sugar": 3,
-   "kcal": 14,
-   "quantity": "250ml",
-   "image": "https://images.openfoodfacts.org/images/products/377/001/264/7018/front_fr.27.400.jpg",
-   "ingredients": "Eau purifiée, Thé ceylan bio, Sucre de canne non raffiné bio, Culture symbiotique de kombucha, Gingembre frais bio",
-   "description": "Kombucha Ceylan Gingembre",
-   "labels": [
-    "organic",
-    "eu-organic",
-    "fr-bio-01"
-   ],
-   "origin": "Paris",
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "25 cl",
-     "container": "Bouteille en verre",
-     "barcode": "3770012647018"
-    }
-   ],
-   "barcodes": [
-    "3770012647018"
-   ],
-   "country": "France",
-   "thumb": "img/9411512dbaeac9.webp"
-  },
-  {
-   "id": "off-3770015456037",
-   "barcode": "3770015456037",
-   "name": "Kombucha",
-   "brand": "Loven",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 2.6,
-   "kcal": 15,
-   "quantity": "330 ml",
-   "image": "https://images.openfoodfacts.org/images/products/377/001/545/6037/front_fr.13.400.jpg",
-   "ingredients": "Loven kombucha (eau filtrée, notre culture de kombucha*, sucre de canne blond du Brésil*, thé vert sencha de Chine* & thé noir du Sri Lanka*), plusieurs semaines de fermentation et quelques bulles (gaz carbonique). Sans gluten. *Ingrédients issus de l'agriculture biologique. Peut contenir des traces d'alcool suite à la fermentation (12%)",
-   "description": null,
-   "labels": [
-    "no-gluten",
-    "organic",
-    "eu-organic",
-    "fr-bio-01",
-    "ab-agriculture-biologique"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "33 cl",
-     "container": null,
-     "barcode": "3770015456037"
-    }
-   ],
-   "barcodes": [
-    "3770015456037"
-   ],
-   "country": null,
-   "thumb": "img/7661c468f9e0e6.webp"
-  },
-  {
-   "id": "off-3770006064296",
-   "barcode": "3770006064296",
-   "name": "Kombucha Maté-Agrumes",
-   "brand": "Lökki",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4,
-   "kcal": 16.2,
-   "quantity": "1 l",
-   "image": "https://images.openfoodfacts.org/images/products/377/000/606/4296/front_fr.28.400.jpg",
-   "ingredients": "[Kombucha Lökki (98,55%) : Eau filtrée, culture de kombucha*, sucre de canne blond du Paraguay*, maté vert du Brésil* (0,30%), thé vert Phongsaly du Laos*], agrumes (1,45%) : pomelo* et citron vert*.",
-   "description": "Kombucha Maté Agrumes",
-   "labels": [
-    "organic",
-    "eu-organic",
-    "fr-bio-01",
-    "ab-agriculture-biologique",
-    "biopartenaire"
-   ],
-   "origin": "France, Brazil, Laos, Paraguay, Cavaillon, France, Provence",
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "33 cl",
-     "container": "Bouteille en verre",
-     "barcode": "3770006064234"
-    },
-    {
-     "quantity": "1 L",
-     "container": "Bouteille en verre",
-     "barcode": "3770006064296"
-    }
-   ],
-   "barcodes": [
-    "3770006064296",
-    "3770006064234"
-   ],
-   "country": "France",
-   "price": null,
-   "region": null,
-   "style": null,
-   "thumb": "img/0298f63bb2104b.webp"
-  },
-  {
-   "id": "off-3770015551022",
-   "barcode": "3770015551022",
-   "name": "Kombucha Vivace bio",
-   "brand": "Fous de l’île",
-   "cat": "kombucha",
-   "abv": 0,
-   "sugar": 3,
-   "kcal": 12,
-   "quantity": "375 ml",
-   "image": "https://images.openfoodfacts.org/images/products/377/001/555/1022/front_fr.17.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic",
-    "ab-agriculture-biologique",
-    "bio"
-   ],
-   "origin": "France",
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "37,5 cl",
-     "container": "Bouteille en verre",
-     "barcode": "3770015551022"
-    }
-   ],
-   "barcodes": [
-    "3770015551022"
-   ],
-   "country": "France",
-   "thumb": "img/ad9d24f92521cb.webp"
-  },
-  {
-   "id": "off-3770008826083",
-   "barcode": "3770008826083",
-   "name": "Kombucha gingembre",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 2,
-   "kcal": 10,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/377/000/882/6083/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3770008826083"
-    }
-   ],
-   "barcodes": [
-    "3770008826083",
-    "5600239172087",
-    "7729706490054"
-   ],
-   "country": null,
-   "price": null,
-   "region": null,
-   "style": null,
-   "thumb": "img/aa31684698c433.webp"
-  },
-  {
-   "id": "off-8437008000176",
-   "barcode": "8437008000176",
-   "name": "Kombucha Lemon Kick",
-   "brand": "Ginger",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4,
-   "kcal": 20,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/843/700/800/0176/front_en.12.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic",
-    "be-bio-02"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "8437008000176"
-    }
-   ],
-   "barcodes": [
-    "8437008000176"
-   ],
-   "country": null,
-   "thumb": "img/b000b0a9f47467.webp"
-  },
-  {
-   "id": "off-3760269850194",
-   "barcode": "3760269850194",
-   "name": "Kombucha original",
-   "brand": "Kyo",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 2.9,
-   "kcal": 14,
-   "quantity": "50 cl",
-   "image": "https://images.openfoodfacts.org/images/products/376/026/985/0194/front_fr.20.400.jpg",
-   "ingredients": "Eau, culture de kombucha 10% (bactéries et levures (dont bêta-glucanes de levures (Saccharomyces cerevisiae))), sucre de canne blond non raffiné* 5%, thé vert Sencha* 0,5%, dioxyde de carbone. *Issu de l'agriculture biologique. Produit non pasteurisé.",
-   "description": "KYO Vive",
-   "labels": [
-    "organic",
-    "eu-organic",
-    "fr-bio-01"
-   ],
-   "origin": "Strasbourg",
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "50 cl",
-     "container": "Bouteille en verre",
-     "barcode": "3760269850194"
-    }
-   ],
-   "barcodes": [
-    "3760269850194"
-   ],
-   "country": null,
-   "thumb": "img/f744804152763b.webp"
-  },
-  {
-   "id": "off-3770018463018",
-   "barcode": "3770018463018",
-   "name": "Kombucha aux agrumes douces",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 3.6,
-   "kcal": 15,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/377/001/846/3018/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3770018463018"
-    }
-   ],
-   "barcodes": [
-    "3770018463018"
-   ],
-   "country": null,
-   "thumb": "img/c190524d114293.webp"
-  },
-  {
-   "id": "off-3545360000026",
-   "barcode": "3545360000026",
-   "name": "Kombucha cassis fleurs de sureau",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 2.4,
-   "kcal": 10,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/354/536/000/0026/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3545360000026"
-    }
-   ],
-   "barcodes": [
-    "3545360000026"
-   ],
-   "country": null,
-   "thumb": "img/86757e71eaacd8.webp"
-  },
-  {
-   "id": "off-3701091701353",
-   "barcode": "3701091701353",
-   "name": "Kombucha Framboise Rose",
-   "brand": "NaturéO",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 3.5,
-   "kcal": 14,
-   "quantity": "500 ml",
-   "image": "https://images.openfoodfacts.org/images/products/370/109/170/1353/front_fr.17.400.jpg",
-   "ingredients": "Kombucha* 98 % (eau filtrée, the vert Sencha 0.3% BOISSON FERMENTEE A BASE DE THES, DE FRUITS ET DE PLAN Lien Son* 0.3% culture de Kombucha, sucre de canne blond transforme durant la fementation), purée de framboises* 1,8 %, eau de rose 01% infiin dhibcus* Q1% &quot;Ingredients issus de l'agriculture biologique Cette boisson est fabriquée en France à partir de thé vert et thé noir d Chine Le Kombucha, la framboise et l'eau de rose sont d'origine france Le kombucha peut contenir des traces d'alcool (&lt;1%). Cette boisson est déconseillée pendant la grossesse.",
-   "description": null,
-   "labels": [],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "50 cl",
-     "container": null,
-     "barcode": "3701091701353"
-    }
-   ],
-   "barcodes": [
-    "3701091701353"
-   ],
-   "country": null,
-   "thumb": "img/29277e67dac3f5.webp"
-  },
-  {
-   "id": "off-3760011134596",
-   "barcode": "3760011134596",
-   "name": "Kombucha gingembre citron",
-   "brand": "La Route des Comptoirs",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 0,
-   "kcal": 2.4,
-   "quantity": "25 cl",
-   "image": "https://images.openfoodfacts.org/images/products/376/001/113/4596/front_fr.3.400.jpg",
-   "ingredients": "Eau filtrée, culture de kombucha* (6%), infusion de gingembre (dés de pomme*, gingembre*, citronnelle*, écorces de citron*, cynorhodon*, huile essentielle de citron*) (2%), infusion stévia rebaudiana*, infusion de thé*.\n*Ingrédients issus de l'agriculture biologique",
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic",
-    "fr-bio-01",
-    "ab-agriculture-biologique"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "25 cl",
-     "container": null,
-     "barcode": "3760011134596"
-    }
-   ],
-   "barcodes": [
-    "3760011134596"
-   ],
-   "country": null,
-   "thumb": "img/2d445e84583f88.webp"
-  },
-  {
-   "id": "off-3770014547132",
-   "barcode": "3770014547132",
-   "name": "Lou kombucha",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 0,
-   "kcal": 6.4,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/377/001/454/7132/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3770014547132"
-    }
-   ],
-   "barcodes": [
-    "3770014547132"
-   ],
-   "country": null,
-   "thumb": "img/a5cc69e5525dc9.webp"
-  },
-  {
-   "id": "off-3760239185998",
-   "barcode": "3760239185998",
-   "name": "Kombucha grenade",
-   "brand": "La Sélection des Comptoirs",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4.3,
-   "kcal": 17,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/376/023/918/5998/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic",
-    "ab-agriculture-biologique"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3760239185998"
-    }
-   ],
-   "barcodes": [
-    "3760239185998"
-   ],
-   "country": null,
-   "thumb": "img/f05b7c6eeec92a.webp"
-  },
-  {
-   "id": "off-3760011134602",
-   "barcode": "3760011134602",
-   "name": "Kombucha Agrumes",
-   "brand": "La Route des Comptoirs",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 0,
-   "kcal": 2.4,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/376/001/113/4602/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3760011134602"
-    }
-   ],
-   "barcodes": [
-    "3760011134602"
-   ],
-   "country": null,
-   "thumb": "img/735752b0bd6522.webp"
-  },
-  {
-   "id": "off-3770013992117",
-   "barcode": "3770013992117",
-   "name": "Kombucha",
-   "brand": "Foliz",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 3.5,
-   "kcal": 14,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/377/001/399/2117/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic",
-    "ab-agriculture-biologique"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3770013992117"
-    }
-   ],
-   "barcodes": [
-    "3770013992117",
-    "3770013992063",
-    "3770013992056"
-   ],
-   "country": null,
-   "price": null,
-   "region": null,
-   "style": null,
-   "thumb": "img/8014e93ea60bc7.webp"
-  },
-  {
-   "id": "off-3760295171072",
-   "barcode": "3760295171072",
-   "name": "Pour Tous Kombucha",
-   "brand": "Le Bio",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 0.5,
-   "kcal": 6.7,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/376/029/517/1072/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3760295171072"
-    }
-   ],
-   "barcodes": [
-    "3760295171072"
-   ],
-   "country": null,
-   "thumb": "img/15aca5095d63ee.webp"
-  },
-  {
-   "id": "off-10605875",
-   "barcode": "10605875",
-   "name": "Gingembre kombucha légèrement pétillant avec du Curcuma",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 0,
-   "kcal": 3,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/000/001/060/5875/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "10605875"
-    }
-   ],
-   "barcodes": [
-    "10605875"
-   ],
-   "country": null,
-   "thumb": "img/a8448ddd47468e.webp"
-  },
-  {
-   "id": "off-5600787049480",
-   "barcode": "5600787049480",
-   "name": "Kombucha pineapple and peach",
-   "brand": "Captain",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4.4,
-   "kcal": 18,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/560/078/704/9480/front_fr.13.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "vegan"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "5600787049480"
-    }
-   ],
-   "barcodes": [
-    "5600787049480"
-   ],
-   "country": null,
-   "thumb": "img/ed4775e4d5f4a6.webp"
-  },
-  {
-   "id": "off-9008700207539",
-   "barcode": "9008700207539",
-   "name": "Kombucha classic",
-   "brand": "Rauch",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 0.5,
-   "kcal": 25,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/900/870/020/7539/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "9008700207539"
-    }
-   ],
-   "barcodes": [
-    "9008700207539"
-   ],
-   "country": null,
-   "thumb": "img/6b45065aba609e.webp"
-  },
-  {
-   "id": "off-3760313531550",
-   "barcode": "3760313531550",
-   "name": "Kombucha Citronnelle et gingembre",
-   "brand": "Marcel & Fils",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4,
-   "kcal": 16.3,
-   "quantity": "1 l",
-   "image": null,
-   "ingredients": "Kombucha (98,8%) : [eau filtrée, culture de kombucha*, sucre de canne blond* du Paraguay, thé vert* du Laos, citronnelle* (0,2%)], jus de gingembre* (1,2%).",
-   "description": null,
-   "labels": [
-    "organic"
-   ],
-   "origin": "Provence",
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "1 L",
-     "container": "Bouteille en verre",
-     "barcode": "3760313531550"
-    }
-   ],
-   "barcodes": [
-    "3760313531550"
-   ],
-   "country": "France"
-  },
-  {
-   "id": "off-3770018227054",
-   "barcode": "3770018227054",
-   "name": "BB Kombucha",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4.2,
-   "kcal": 16.7,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/377/001/822/7054/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3770018227054"
-    }
-   ],
-   "barcodes": [
-    "3770018227054",
-    "0705632712610",
-    "0705632712634",
-    "0705632712672",
-    "0745114159137"
-   ],
-   "country": null,
-   "price": null,
-   "region": null,
-   "style": null,
-   "thumb": "img/025ba6d903a79f.webp"
-  },
-  {
-   "id": "off-0725765444684",
-   "barcode": "0725765444684",
-   "name": "Takubeh kombucha",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4.1,
-   "kcal": 19.3,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/072/576/544/4684/front_fr.9.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "0725765444684"
-    }
-   ],
-   "barcodes": [
-    "0725765444684"
-   ],
-   "country": null,
-   "thumb": "img/9970439109b238.webp"
-  },
-  {
-   "id": "off-3760269850927",
-   "barcode": "3760269850927",
-   "name": "Kombucha poire hibiscus",
-   "brand": "Kyo",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 3.9,
-   "kcal": 16,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/376/026/985/0927/front_fr.13.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3760269850927"
-    }
-   ],
-   "barcodes": [
-    "3760269850927"
-   ],
-   "country": null,
-   "thumb": "img/9ae5851e423b96.webp"
-  },
-  {
-   "id": "off-3770015456136",
-   "barcode": "3770015456136",
-   "name": "Boisson",
-   "brand": "Loven",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": null,
-   "kcal": null,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/377/001/545/6136/front_fr.3.400.jpg",
-   "ingredients": "Loven Kombucha 97% (eau filtrée, notre culture de kombucha, sucre de canne blond du Brésil&quot;, thé vert sencha de Jus et zeste de citron vert (0.5%) Menthe&quot; (0,4%) Piment Chine & thé noir du Sri Lanka) Jus de citron bergamote&quot; (2%) d'Espelette. Plusieurs semaines de fermentation et quelques bulles (gaz carbonique). Sans gluten. Ingrédients issus de l'agriculture biologique. Peut contenir des traces d'alcoor suite à la fermentation (12) ** Valeurs nutritionelles pour 100ml: Energie: 84 kJ/",
-   "description": null,
-   "labels": [
-    "no-gluten",
-    "organic",
-    "eu-organic",
-    "fr-bio-01",
-    "ab-agriculture-biologique"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3770015456136"
-    }
-   ],
-   "barcodes": [
-    "3770015456136"
-   ],
-   "country": null,
-   "thumb": "img/bdc2c5381c0992.webp"
-  },
-  {
-   "id": "off-3770018227108",
-   "barcode": "3770018227108",
-   "name": "BB Kombucha Gingembre Citronnelle",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4,
-   "kcal": 16,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/377/001/822/7108/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic",
-    "ab-agriculture-biologique"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3770018227108"
-    }
-   ],
-   "barcodes": [
-    "3770018227108"
-   ],
-   "country": null,
-   "thumb": "img/3db556e8170987.webp"
-  },
-  {
-   "id": "off-3770018227115",
-   "barcode": "3770018227115",
-   "name": "Kombucha original",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4,
-   "kcal": 16,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/377/001/822/7115/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic",
-    "ab-agriculture-biologique"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3770018227115"
-    }
-   ],
-   "barcodes": [
-    "3770018227115",
-    "03015328"
-   ],
-   "country": null,
-   "price": null,
-   "region": null,
-   "style": null
-  },
-  {
-   "id": "off-3760121219671",
-   "barcode": "3760121219671",
-   "name": "Kombucha Pomme Poire Cannelle CC",
-   "brand": "Biocoop",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 2.9,
-   "kcal": 12,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/376/012/121/9671/front_fr.3.400.jpg",
-   "ingredients": "Kombucha* 92,4% (eau filtrée, culture de kombucha*, sucre de canne blond*, thé vert Sencha* 0,4% (Chine)), jus de pomme* 2,5% (France), jus de poire* 2,5% (France), épices* (cannelle* 0,3% (Madagascar), badiane* , anis*, girofle* ), jus de citron jaune*\n*Issu de l'agriculture biologique\nIssu du commerce équitable (5.4%)",
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic",
-    "ab-agriculture-biologique"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "75 cl",
-     "container": null,
-     "barcode": "3760121219671"
-    }
-   ],
-   "barcodes": [
-    "3760121219671"
-   ],
-   "country": null,
-   "thumb": "img/8bc23225e012d5.webp"
-  },
-  {
-   "id": "off-3770006135439",
-   "barcode": "3770006135439",
-   "name": "Kombucha spirit",
-   "brand": "So",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 2.9,
-   "kcal": 12,
-   "quantity": "330ml",
-   "image": "https://images.openfoodfacts.org/images/products/377/000/613/5439/front_fr.9.400.jpg",
-   "ingredients": "Kombucha (96,45%) naturellement fermenté et carbonaté [eau filtrée, culture de kombucha&quot;, sucre de canne blond*, thé vert Sencha longues feuilles (0,4%)], morceaux de mangue* (15%), arome naturel de mangue* (0,25%), rooibos*, jus de citron jaune&quot;. *issu de l'agriculture biologique.",
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic",
-    "fr-bio-01",
-    "ab-agriculture-biologique"
-   ],
-   "origin": "France",
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "33 cl",
-     "container": null,
-     "barcode": "3770006135439"
-    }
-   ],
-   "barcodes": [
-    "3770006135439"
-   ],
-   "country": "France",
-   "thumb": "img/e362d1a5bee3ea.webp"
-  },
-  {
-   "id": "off-3770022989054",
-   "barcode": "3770022989054",
-   "name": "Kombucha citron",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 3.5,
-   "kcal": 14,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/377/002/298/9054/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3770022989054"
-    }
-   ],
-   "barcodes": [
-    "3770022989054"
-   ],
-   "country": null
-  },
-  {
-   "id": "off-3770017807356",
-   "barcode": "3770017807356",
-   "name": "Kombucha Aux Feuilles De Clementine",
-   "brand": "Archipel",
-   "cat": "kombucha",
-   "abv": 0,
-   "sugar": 2.4,
-   "kcal": 13,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/377/001/780/7356/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3770017807356"
-    }
-   ],
-   "barcodes": [
-    "3770017807356"
-   ],
-   "region": null,
-   "style": null,
-   "note": null,
-   "price": "4,50 €",
-   "sourceUrl": "https://www.sanzalc.com",
-   "retailers": [
-    "Sanzalc"
-   ],
-   "country": null,
-   "thumb": "img/d75926d41d542d.webp"
-  },
-  {
-   "id": "off-3770028356003",
-   "barcode": "3770028356003",
-   "name": "Kamaté",
-   "brand": "Kombuch'Alpes",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4.3,
-   "kcal": 16,
-   "quantity": "33 cl",
-   "image": "https://images.openfoodfacts.org/images/products/377/002/835/6003/front_fr.3.400.jpg",
-   "ingredients": "Eau gazéifiée, sucre, vinaigre de kombucha, jus de citron*, maté* (1%) *Issus de l'agriculture biologique",
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic",
-    "fr-bio-01"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "33 cl",
-     "container": null,
-     "barcode": "3770028356003"
-    }
-   ],
-   "barcodes": [
-    "3770028356003"
-   ],
-   "country": null,
-   "thumb": "img/154a3b3574e148.webp"
-  },
-  {
-   "id": "off-9340784003868",
-   "barcode": "9340784003868",
-   "name": "Organic Kombucha Ginger and Tumeric",
-   "brand": "Lo Bros",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 1,
-   "kcal": 26,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/934/078/400/3868/front_fr.4.400.jpg",
-   "ingredients": "Kombucha (Filtered Water, Kombucha Culture, Black Tea, Green Tea, Raw Sugar), Sweeteners (Naturally Fermented Glucose [Erythritol], Stevia Leaf [Steviol Glycosides]), Apple Cider Vinegar, Acacia Fibre, Natural Flavour (Ginger, Turmeric), Probiotics",
-   "description": null,
-   "labels": [
-    "bio"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "9340784003868"
-    }
-   ],
-   "barcodes": [
-    "9340784003868"
-   ],
-   "country": null,
-   "thumb": "img/3282b8099130e1.webp"
-  },
-  {
-   "id": "off-3465510024149",
-   "barcode": "3465510024149",
-   "name": "Kombucha",
-   "brand": "Germline",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 2.5,
-   "kcal": 10,
-   "quantity": "1L",
-   "image": "https://images.openfoodfacts.org/images/products/346/551/002/4149/front_fr.3.400.jpg",
-   "ingredients": "Kombucha",
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic",
-    "ab-agriculture-biologique"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "1 L",
-     "container": null,
-     "barcode": "3465510024149"
-    }
-   ],
-   "barcodes": [
-    "3465510024149"
-   ],
-   "country": null,
-   "thumb": "img/02ab808934bb20.webp"
-  },
-  {
-   "id": "off-3770028356140",
-   "barcode": "3770028356140",
-   "name": "Kombucha Cassis Menthe",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 0.5,
-   "kcal": 0.9,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/377/002/835/6140/front_fr.3.400.jpg",
-   "ingredients": "INGRÉDIENTS 100% FRANÇAIS: Eau, culture de kombucha*, jus de cassis*, sucre** de betterave* français, mélisse*, lavande*, menthe*, framboisier* *Ingrédients issus de l'agriculture biologique **Intégralement consommé par la fermentation",
-   "description": null,
-   "labels": [
-    "organic"
-   ],
-   "origin": "France",
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3770028356140"
-    }
-   ],
-   "barcodes": [
-    "3770028356140"
-   ],
-   "country": "France",
-   "thumb": "img/614ee8c6a0ae30.webp"
-  },
-  {
-   "id": "off-3760239186834",
-   "barcode": "3760239186834",
-   "name": "Kombucha Ananas Combawa",
-   "brand": "La Sélection des Comptoirs",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4.4,
-   "kcal": 17,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/376/023/918/6834/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3760239186834"
-    }
-   ],
-   "barcodes": [
-    "3760239186834"
-   ],
-   "country": null
-  },
-  {
-   "id": "off-3770006064562",
-   "barcode": "3770006064562",
-   "name": "Kombucha Sobacha Poire Vanille",
-   "brand": "Lökki",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4,
-   "kcal": 16.4,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/377/000/606/4562/front_en.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic",
-    "ab-agriculture-biologique"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3770006064562"
-    }
-   ],
-   "barcodes": [
-    "3770006064562"
-   ],
-   "country": null,
-   "thumb": "img/15482eca2384d5.webp"
-  },
-  {
-   "id": "off-4260742810985",
-   "barcode": "4260742810985",
-   "name": "Curcuma & Chili Kombucha",
-   "brand": "ROY",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4.4,
-   "kcal": 19,
-   "quantity": "330 ml",
-   "image": "https://images.openfoodfacts.org/images/products/426/074/281/0985/front_en.9.400.jpg",
-   "ingredients": "85% tea infusion* (water, green tea*, black tea*), kombucha culture* (yeast* & bacteria cultures), raw cane sugar*, 0.75% curcuma juice*, 0.75% ginger juice*, 0,5% chilipepper juice*, carbonic acid. *from controlled organic cultivation",
-   "description": null,
-   "labels": [
-    "no-gluten",
-    "organic",
-    "vegan"
-   ],
-   "origin": "Berlin, Germany",
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "33 cl",
-     "container": "Canette",
-     "barcode": "4260742810985"
-    }
-   ],
-   "barcodes": [
-    "4260742810985"
-   ],
-   "country": "Allemagne",
-   "thumb": "img/d037522a92a119.webp"
-  },
-  {
-   "id": "off-3760266661021",
-   "barcode": "3760266661021",
-   "name": "Houblons",
-   "brand": "Hopfield",
-   "cat": "soft",
-   "abv": 0.5,
-   "sugar": 2.2,
-   "kcal": 11,
-   "quantity": "33 cl",
-   "image": "https://images.openfoodfacts.org/images/products/376/026/666/1021/front_en.3.400.jpg",
-   "ingredients": "Kombucha (eau filtrée, sucre de canne blond*, thé vert Sencha*, culture de kombucha), mélange de trois houblons*, dioxyde de carbone. *Ingrédients issus de l'Agriculture Biologique.",
-   "description": "Boisson fermentée, gazeuse, à base de thé vert et de 3 différents houblons, pasteurisée, biologique",
-   "labels": [
-    "organic",
-    "eu-organic",
-    "fr-bio-01"
-   ],
-   "origin": "France, China, Colombia, Fabriqué par Bio Brasseurs",
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "33 cl",
-     "container": null,
-     "barcode": "3760266661021"
-    }
-   ],
-   "barcodes": [
-    "3760266661021"
-   ],
-   "country": "France",
-   "thumb": "img/54577c8e04183c.webp"
-  },
-  {
-   "id": "off-0646680999601",
-   "barcode": "0646680999601",
-   "name": "Rupella Gingembre et citron",
-   "brand": "Kombucha",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 3.2,
-   "kcal": 16.5,
-   "quantity": "33 cl",
-   "image": "https://images.openfoodfacts.org/images/products/064/668/099/9601/front_en.3.400.jpg",
-   "ingredients": "Eau, thé noir, sucre de canne blond, culture de kombucha, jus de gingembre (1%), jus de citron (0.5%), adjonction de CO2.",
-   "description": null,
-   "labels": [],
-   "origin": "Poitou-Charentes",
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "33 cl",
-     "container": null,
-     "barcode": "0646680999601"
-    }
-   ],
-   "barcodes": [
-    "0646680999601"
-   ],
-   "country": "France",
-   "thumb": "img/a1e2cfe694bef6.webp"
-  },
-  {
-   "id": "off-0774408145068",
-   "barcode": "0774408145068",
-   "name": "Framboise Hibiscus",
-   "brand": "Noko",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 3,
-   "kcal": 12.8,
-   "quantity": "33",
-   "image": "https://images.openfoodfacts.org/images/products/077/440/814/5068/front_fr.3.400.jpg",
-   "ingredients": "Kombucha 98.75% (eau, culture de kombucha, Sucre, thé vert&quot;), dioxyde de carbone, fleurs d'hibiscus 0.3%* arôme framboise 0.3%*, extrait naturel de citron vert 0.1%*. *= produits issus de l'agriculture biologique",
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic",
-    "fr-bio-01",
-    "ab-agriculture-biologique"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "0774408145068"
-    }
-   ],
-   "barcodes": [
-    "0774408145068"
-   ],
-   "country": null,
-   "thumb": "img/6ae75087d234e2.webp"
-  },
-  {
-   "id": "off-3770018227238",
-   "barcode": "3770018227238",
-   "name": "Bb kombucha poire chaï rooibos",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4.5,
-   "kcal": 18,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/377/001/822/7238/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3770018227238"
-    }
-   ],
-   "barcodes": [
-    "3770018227238"
-   ],
-   "country": null
-  },
-  {
-   "id": "off-0774403280030",
-   "barcode": "0774403280030",
-   "name": "Kombucha",
-   "brand": "Ciao",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 2.1,
-   "kcal": 16,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/077/440/328/0030/front_fr.3.400.jpg",
-   "ingredients": "97.3% thé de kombucha (eau, sucre, 0.5% thé vert, culture de kombucha), 1.5% jus de citron, 0.5% purée de Yuzu, concentré de carthame et de spiruline, arome naturel de menthe, édulcorant (glycosides de stéviol), dioxyde carbone",
-   "description": null,
-   "labels": [],
-   "origin": "Spain",
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "0774403280030"
-    }
-   ],
-   "barcodes": [
-    "0774403280030"
-   ],
-   "country": "Espagne",
-   "thumb": "img/e8644dcb61b4ad.webp"
-  },
-  {
-   "id": "off-3760192490894",
-   "barcode": "3760192490894",
-   "name": "Kombucha menthe poivree",
-   "brand": "Karma",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 2.5,
-   "kcal": 11,
-   "quantity": "500 ml",
-   "image": "https://images.openfoodfacts.org/images/products/376/019/249/0894/front_fr.35.400.jpg",
-   "ingredients": "99,5 % Karma Kombucha [thé vert* (eau filtré + thé vert* Chun Mee de la région d'Hubeai), sucre de canne blond* du Brésil (transformé durant la fermentation), culture de Kombucha* (bactéries et levures)], infusion de menthe poivrée*.",
-   "description": "kombucha",
-   "labels": [
-    "organic",
-    "eu-organic",
-    "ab-agriculture-biologique"
-   ],
-   "origin": "France",
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "50 cl",
-     "container": "Bouteille en verre",
-     "barcode": "3760192490894"
-    }
-   ],
-   "barcodes": [
-    "3760192490894"
-   ],
-   "country": "France",
-   "thumb": "img/9a2f738ba6168d.webp"
-  },
-  {
-   "id": "off-3760266660048",
-   "barcode": "3760266660048",
-   "name": "Kombucha Thé fermenté bio",
-   "brand": "Kyo",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4,
-   "kcal": 16,
-   "quantity": "33 cl",
-   "image": "https://images.openfoodfacts.org/images/products/376/026/666/0048/front_fr.23.400.jpg",
-   "ingredients": "KYO Kombucha (95 %) : [eau filtrée, thé vert Sencha, sucre de canne blond, culture de kombucha], infusion composée d'hibiscus, de poire et de poivre blanc (5 %).",
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic",
-    "fr-bio-01",
-    "ab-agriculture-biologique",
-    "bio"
-   ],
-   "origin": "France",
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "33 cl",
-     "container": "Bouteille en verre",
-     "barcode": "3760266660048"
-    }
-   ],
-   "barcodes": [
-    "3760266660048"
-   ],
-   "country": "France",
-   "thumb": "img/fbe5e33f43a961.webp"
-  },
-  {
-   "id": "off-3770006135057",
-   "barcode": "3770006135057",
-   "name": "Kombucha Agrumes Curcuma",
-   "brand": "So Kolbucha",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 2.4,
-   "kcal": 18,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/377/000/613/5057/front_fr.13.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic",
-    "fr-bio-01",
-    "ab-agriculture-biologique"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3770006135057"
-    }
-   ],
-   "barcodes": [
-    "3770006135057"
-   ],
-   "country": null,
-   "thumb": "img/16be07299d1e22.webp"
-  },
-  {
-   "id": "off-3770006135064",
-   "barcode": "3770006135064",
-   "name": "Cassis Fleurs de Sureau",
-   "brand": "Marque à préciser",
-   "cat": "soft",
-   "abv": null,
-   "sugar": 2.4,
-   "kcal": 18,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/377/000/613/5064/front_fr.11.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3770006135064"
-    }
-   ],
-   "barcodes": [
-    "3770006135064"
-   ],
-   "country": null,
-   "thumb": "img/c8edd3acfe21c4.webp"
-  },
-  {
-   "id": "off-4026292002009",
-   "barcode": "4026292002009",
-   "name": "Kombucha Naturel",
-   "brand": "Begon",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 2,
-   "kcal": 11.8,
-   "quantity": "750 ml",
-   "image": "https://images.openfoodfacts.org/images/products/402/629/200/2009/front_fr.3.400.jpg",
-   "ingredients": "Infusion d'un mélange de thés aux herbes, sucre brut de canne, culture de combucha.",
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "75 cl",
-     "container": "Bouteille en verre",
-     "barcode": "4026292002009"
-    }
-   ],
-   "barcodes": [
-    "4026292002009"
-   ],
-   "country": null,
-   "thumb": "img/6076c8bee5f7d2.webp"
-  },
-  {
-   "id": "off-5400706615167",
-   "barcode": "5400706615167",
-   "name": "Kombucha au gingembre",
-   "brand": "Purasana",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4.3,
-   "kcal": 21,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/540/070/661/5167/front_fr.4.400.jpg",
-   "ingredients": "infusion de thé vert* et gingembre* (eau filtrée + mix de thé), sucre de canne* (transformé par fermentation), cultures de kombucha (bactéries et levures)",
-   "description": null,
-   "labels": [
-    "organic",
-    "vegan"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "5400706615167"
-    }
-   ],
-   "barcodes": [
-    "5400706615167"
-   ],
-   "country": null,
-   "thumb": "img/3cea74f5260b1e.webp"
-  },
-  {
-   "id": "off-5600787049060",
-   "barcode": "5600787049060",
-   "name": "Kombucha Cayenne Peper Bio Kombucha",
-   "brand": "Captain",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 44,
-   "kcal": 18,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/560/078/704/9060/front_fr.24.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic",
-    "vegan",
-    "bio"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "40 cl",
-     "container": null,
-     "barcode": "5600787049060"
-    }
-   ],
-   "barcodes": [
-    "5600787049060"
-   ],
-   "country": null,
-   "thumb": "img/4548ed97a7657a.webp"
-  },
-  {
-   "id": "off-5425016890486",
-   "barcode": "5425016890486",
-   "name": "Kombucha Thé Vert Hibiscus",
-   "brand": "Thylbert",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 0.2,
-   "kcal": 4,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/542/501/689/0486/front_fr.4.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic",
-    "vegan",
-    "be-bio-02"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "5425016890486"
-    }
-   ],
-   "barcodes": [
-    "5425016890486"
-   ],
-   "country": null,
-   "thumb": "img/326f1b6ec4589d.webp"
-  },
-  {
-   "id": "off-3760192491990",
-   "barcode": "3760192491990",
-   "name": "Boisson",
-   "brand": "Ucha",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 2.5,
-   "kcal": 11,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/376/019/249/1990/front_fr.4.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3760192491990"
-    }
-   ],
-   "barcodes": [
-    "3760192491990"
-   ],
-   "country": null,
-   "thumb": "img/18a947408aa6a5.webp"
-  },
-  {
-   "id": "off-3455270151018",
-   "barcode": "3455270151018",
-   "name": "Kombucha nature",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4,
-   "kcal": 16,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/345/527/015/1018/front_fr.13.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3455270151018"
-    }
-   ],
-   "barcodes": [
-    "3455270151018",
-    "0705632742617"
-   ],
-   "country": null,
-   "price": null,
-   "region": null,
-   "style": null,
-   "thumb": "img/907e4053678a02.webp"
-  },
-  {
-   "id": "off-3455270151049",
-   "barcode": "3455270151049",
-   "name": "Kombucha hibiscus piment",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4,
-   "kcal": 14,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/345/527/015/1049/front_fr.4.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3455270151049"
-    }
-   ],
-   "barcodes": [
-    "3455270151049"
-   ],
-   "country": null,
-   "thumb": "img/dba98334b19cb5.webp"
-  },
-  {
-   "id": "off-3455270151025",
-   "barcode": "3455270151025",
-   "name": "Kombucha menthe poivree",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4,
-   "kcal": 16,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/345/527/015/1025/front_fr.4.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3455270151025"
-    }
-   ],
-   "barcodes": [
-    "3455270151025"
-   ],
-   "country": null,
-   "thumb": "img/3a191bef1ad990.webp"
-  },
-  {
-   "id": "off-3168930155430",
-   "barcode": "3168930155430",
-   "name": "Master brew Kombucha",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 3.3,
-   "kcal": 15,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/316/893/015/5430/front_fr.4.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "no-gluten",
-    "organic",
-    "eu-organic",
-    "vegan",
-    "be-bio-01"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3168930155430"
-    }
-   ],
-   "barcodes": [
-    "3168930155430"
-   ],
-   "country": null,
-   "thumb": "img/791239a3e4d9a3.webp"
-  },
-  {
-   "id": "off-9350271000492",
-   "barcode": "9350271000492",
-   "name": "Kombucha Lemon Lime and Mint",
-   "brand": "Remedy",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 0,
-   "kcal": 7,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/935/027/100/0492/front_fr.4.400.jpg",
-   "ingredients": "Certified organic raw kombucha (pure water, wild kombucha culture, organic black tea*, organic green tea*, naturally fermented organic glucose* (erythritol), organic lemon*, natural mint extract, natural lime extract, organic stevia* (steviol glycosides). Certified organic ingredients",
-   "description": null,
-   "labels": [
-    "organic"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": "Bouteille en verre",
-     "barcode": "9350271000492"
-    }
-   ],
-   "barcodes": [
-    "9350271000492"
-   ],
-   "country": null,
-   "thumb": "img/9246b7bdcbe2c6.webp"
-  },
-  {
-   "id": "off-0779996135040",
-   "barcode": "0779996135040",
-   "name": "SO Kombucha",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4.1,
-   "kcal": 24,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/077/999/613/5040/front_fr.4.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic",
-    "fr-bio-01",
-    "ab-agriculture-biologique"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "0779996135040"
-    }
-   ],
-   "barcodes": [
-    "0779996135040",
-    "3770006135187"
-   ],
-   "country": null,
-   "price": null,
-   "region": null,
-   "style": null,
-   "thumb": "img/386d3ec30ae698.webp"
-  },
-  {
-   "id": "off-3760266666316",
-   "barcode": "3760266666316",
-   "name": "Kombucha Bio Cannelle Anis",
-   "brand": "R",
-   "cat": "kombucha",
-   "abv": 0.5,
-   "sugar": 2.2,
-   "kcal": 11,
-   "quantity": "33 cl",
-   "image": "https://images.openfoodfacts.org/images/products/376/026/666/6316/front_fr.13.400.jpg",
-   "ingredients": "Kombucha (eau filtrée, sucre de canne blond*, thé vert Sencha*, culture de kombucha), mélange de cannelle*, d'anis étoilé, d'épices de Noël, dioxyde de carbone. *Ingrédients issus de l'Agriculture Biologique.",
-   "description": "Boisson fermentée, gazeuse, à base de thé vert, aux épices de Noël, biologique",
-   "labels": [
-    "organic",
-    "eu-organic",
-    "fr-bio-01",
-    "bio"
-   ],
-   "origin": "China, Colombia, Ghana, Guatemala, India, Serbia, Sri Lanka, Vietnam, Fabriqué par Bio Brasseurs",
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "33 cl",
-     "container": null,
-     "barcode": "3760266666316"
-    },
-    {
-     "quantity": "75 cl",
-     "container": null,
-     "barcode": "3760266660093"
-    }
-   ],
-   "barcodes": [
-    "3760266666316",
-    "3760266660093"
-   ],
-   "country": null,
-   "price": null,
-   "region": null,
-   "style": null,
-   "thumb": "img/df2e934562da8b.webp"
-  },
-  {
-   "id": "off-3455270151032",
-   "barcode": "3455270151032",
-   "name": "Kombucha the vert curcuma gingembre",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4,
-   "kcal": 16,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/345/527/015/1032/front_fr.4.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3455270151032"
-    }
-   ],
-   "barcodes": [
-    "3455270151032"
-   ],
-   "country": null,
-   "thumb": "img/e9527238f1a4a5.webp"
-  },
-  {
-   "id": "off-3700036905870",
-   "barcode": "3700036905870",
-   "name": "Kombucha thé fermenté",
-   "brand": "Naturalia",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 2,
-   "kcal": 10,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/370/003/690/5870/front_fr.4.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3700036905870"
-    }
-   ],
-   "barcodes": [
-    "3700036905870"
-   ],
-   "country": null,
-   "thumb": "img/efe473778e1483.webp"
-  },
-  {
-   "id": "off-9350271000218",
-   "barcode": "9350271000218",
-   "name": "Organic kombucha",
-   "brand": "Remedy",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": null,
-   "kcal": 2.8,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/935/027/100/0218/front_fr.4.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "bio"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "9350271000218"
-    }
-   ],
-   "barcodes": [
-    "9350271000218"
-   ],
-   "country": null,
-   "thumb": "img/57654da97aaa45.webp"
-  },
-  {
-   "id": "off-5407005240021",
-   "barcode": "5407005240021",
-   "name": "Kombucha Mango Turmeric",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 3.8,
-   "kcal": 15,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/540/700/524/0021/front_fr.4.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "vegan"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "5407005240021"
-    }
-   ],
-   "barcodes": [
-    "5407005240021"
-   ],
-   "country": null,
-   "thumb": "img/46efe0987876c1.webp"
-  },
-  {
-   "id": "off-3770010589051",
-   "barcode": "3770010589051",
-   "name": "Kombucha pomme curcuma",
-   "brand": "Jubiles",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4.8,
-   "kcal": 22,
-   "quantity": "25 cL",
-   "image": "https://images.openfoodfacts.org/images/products/377/001/058/9051/front_fr.12.400.jpg",
-   "ingredients": "Eau filtrée, culture de kombucha, sucre blond de canne*, thé vert Sencha*, jus frais: jus de pomme (0,7%)*, jus de curcuma (0,5%)*. *Ingrédients issus de l'agriculture biologique.",
-   "description": "Boisson au thé et au jus de fruits frais (Pomme & Curcuma)",
-   "labels": [
-    "organic",
-    "eu-organic",
-    "fr-bio-01",
-    "ab-agriculture-biologique"
-   ],
-   "origin": "France, Joinville-le-pont",
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "25 cl",
-     "container": "Bouteille",
-     "barcode": "3770010589051"
-    }
-   ],
-   "barcodes": [
-    "3770010589051"
-   ],
-   "country": "France",
-   "thumb": "img/aef1735bd89922.webp"
-  },
-  {
-   "id": "off-3770006064210",
-   "barcode": "3770006064210",
-   "name": "Kombucha Chaga-Rooibos-Vanille",
-   "brand": "Lökki",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4,
-   "kcal": 15.9,
-   "quantity": "33 cl",
-   "image": "https://images.openfoodfacts.org/images/products/377/000/606/4210/front_fr.38.400.jpg",
-   "ingredients": "[Kombucha Lökki (99,95%) : Eau filtrée, culture de kombucha*, sucre de canne blond du Paraguay*, rooibos d'Afrique du Sud* (0,22%), thé noir Lien Son du Vietnam* (0,15%), chaga* (0,12%)], extrait de vanille bourbon de Madagascar* (0,05%).",
-   "description": "Kombucha Chaga Rooibos Vanille",
-   "labels": [
-    "organic",
-    "eu-organic",
-    "fr-bio-01",
-    "ab-agriculture-biologique",
-    "biopartenaire"
-   ],
-   "origin": "Madagascar, Paraguay, South Africa, Vietnam, Cavaillon, France, Provence",
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "33 cl",
-     "container": "Bouteille en verre",
-     "barcode": "3770006064210"
-    }
-   ],
-   "barcodes": [
-    "3770006064210"
-   ],
-   "country": "France"
-  },
-  {
-   "id": "off-9340784003905",
-   "barcode": "9340784003905",
-   "name": "Organic kombucha Raspberry & Lemon",
-   "brand": "Lo Bros",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 0.5,
-   "kcal": 5,
-   "quantity": "330ml",
-   "image": "https://images.openfoodfacts.org/images/products/934/078/400/3905/front_fr.4.400.jpg",
-   "ingredients": "Kombucha (Filtered Water, Kombucha Culture, Black Tea, Green Tea, Raw Sugar), Sweeteners (Naturally Fermented Glucose [Erythritol], Stevia Leaf [Steviol Glycosides]), Apple Cider Vinegar, Acacia Fibre, Natural Flavour (Raspberry, Lemon), Black Carrot Concentrate, Probiotics.",
-   "description": null,
-   "labels": [
-    "bio"
-   ],
-   "origin": "New Zealand",
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "33 cl",
-     "container": null,
-     "barcode": "9340784003905"
-    }
-   ],
-   "barcodes": [
-    "9340784003905"
-   ],
-   "country": null,
-   "thumb": "img/6cc2a6131dcd93.webp"
-  },
-  {
-   "id": "off-3760192497794",
-   "barcode": "3760192497794",
-   "name": "Kombucha Mango",
-   "brand": "Karma",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 2.5,
-   "kcal": 11,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/376/019/249/7794/front_fr.11.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic",
-    "fr-bio-01"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3760192497794"
-    }
-   ],
-   "barcodes": [
-    "3760192497794"
-   ],
-   "country": null,
-   "thumb": "img/3c23d25e3675db.webp"
-  },
-  {
-   "id": "off-5033637000261",
-   "barcode": "5033637000261",
-   "name": "Classic Kombucha",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4.5,
-   "kcal": 26,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/503/363/700/0261/front_fr.4.400.jpg",
-   "ingredients": "Fitered water, cane sugar, green tea, kombucha cultures, carbon dioxide.",
-   "description": null,
-   "labels": [
-    "vegan"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "5033637000261"
-    }
-   ],
-   "barcodes": [
-    "5033637000261"
-   ],
-   "country": null,
-   "thumb": "img/09d920c8fc5565.webp"
-  },
-  {
-   "id": "off-3701026304536",
-   "barcode": "3701026304536",
-   "name": "Kombucha thé noir",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4.5,
-   "kcal": 19,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/370/102/630/4536/front_fr.4.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic",
-    "ab-agriculture-biologique"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3701026304536"
-    }
-   ],
-   "barcodes": [
-    "3701026304536",
-    "3701026304574",
-    "3770008826038"
-   ],
-   "country": null,
-   "price": null,
-   "region": null,
-   "style": null,
-   "thumb": "img/4dac198f099ed5.webp"
-  },
-  {
-   "id": "off-3770013379024",
-   "barcode": "3770013379024",
-   "name": "Refeel kombucha",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 3.7,
-   "kcal": 15,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/377/001/337/9024/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3770013379024"
-    }
-   ],
-   "barcodes": [
-    "3770013379024"
-   ],
-   "country": null
-  },
-  {
-   "id": "off-54316393",
-   "barcode": "54316393",
-   "name": "Tsin Kombucha",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 0,
-   "kcal": 31,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/000/005/431/6393/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "54316393"
-    }
-   ],
-   "barcodes": [
-    "54316393"
-   ],
-   "country": null,
-   "thumb": "img/da73aebd502727.webp"
-  },
-  {
-   "id": "off-3770013992025",
-   "barcode": "3770013992025",
-   "name": "Kombucha Framboise Rose",
-   "brand": "Foliz",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4,
-   "kcal": 16,
-   "quantity": "330 mL",
-   "image": "https://images.openfoodfacts.org/images/products/377/001/399/2025/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "region": "Gers",
-   "style": "Kombucha",
-   "price": null,
-   "note": null,
-   "formats": [
-    {
-     "quantity": "33 cl",
-     "container": null,
-     "barcode": "3770013992025"
-    }
-   ],
-   "barcodes": [
-    "3770013992025"
-   ],
-   "country": "France",
-   "thumb": "img/3bda703148cd2f.webp"
-  },
-  {
-   "id": "off-3770013992018",
-   "barcode": "3770013992018",
-   "name": "Kombucha mangue curcuma",
-   "brand": "Foliz",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 3.5,
-   "kcal": 14,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/377/001/399/2018/front_fr.10.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3770013992018"
-    }
-   ],
-   "barcodes": [
-    "3770013992018"
-   ],
-   "country": null
-  },
-  {
-   "id": "off-3770013992032",
-   "barcode": "3770013992032",
-   "name": "Kombucha citron vert Menthe",
-   "brand": "Foliz",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4,
-   "kcal": 16,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/377/001/399/2032/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic",
-    "ab-agriculture-biologique"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3770013992032"
-    }
-   ],
-   "barcodes": [
-    "3770013992032"
-   ],
-   "country": null,
-   "thumb": "img/c6171370495de4.webp"
-  },
-  {
-   "id": "off-90280573",
-   "barcode": "90280573",
-   "name": "Kombucha",
-   "brand": "Rauch",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 5.9,
-   "kcal": 27,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/000/009/028/0573/front_fr.10.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "90280573"
-    }
-   ],
-   "barcodes": [
-    "90280573"
-   ],
-   "country": null,
-   "thumb": "img/bceeafaa50849d.webp"
-  },
-  {
-   "id": "off-9340784003929",
-   "barcode": "9340784003929",
-   "name": "Kombucha",
-   "brand": "Lo Bros",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 0.3,
-   "kcal": 2.9,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/934/078/400/3929/front_en.25.400.jpg",
-   "ingredients": "kombucha* (water, kombucha culture&quot;, green tea&quot;, oolong țea&quot;, raw sugar*), sweeteners naturally fermented glucose (erythritol), stevia leaf (steviol glycosides)], raspberry juice çoncentrate&quot;, natural flavour (raspberry, lemon), probiotics. *certified organic ingredients trace amounts of alcohol are produced during fermentation. alcohol volumes in this product do not exceed those allowed under fsanz state and territory based legislations.",
-   "description": null,
-   "labels": [],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "9340784003929"
-    }
-   ],
-   "barcodes": [
-    "9340784003929"
-   ],
-   "country": null,
-   "thumb": "img/f670c11ad50045.webp"
-  },
-  {
-   "id": "off-3770010589624",
-   "barcode": "3770010589624",
-   "name": "Kombucha Spice Pomme & Curcuma",
-   "brand": "Atika",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4.8,
-   "kcal": 22,
-   "quantity": "33 cL",
-   "image": "https://images.openfoodfacts.org/images/products/377/001/058/9624/front_fr.9.400.jpg",
-   "ingredients": "Eau filtrée, culture de kombucha, sucre blond de canne, thé vert Sencha, jus frais : je de pomme (0,7%), jus de curcuma (0,5%)",
-   "description": "boisson fermentée à base de thé",
-   "labels": [
-    "organic",
-    "eu-organic",
-    "ab-agriculture-biologique"
-   ],
-   "origin": "France",
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "33 cl",
-     "container": "Bouteille plastique",
-     "barcode": "3770010589624"
-    }
-   ],
-   "barcodes": [
-    "3770010589624"
-   ],
-   "country": "France",
-   "thumb": "img/543121f29b0502.webp"
-  },
-  {
-   "id": "off-0745114159113",
-   "barcode": "0745114159113",
-   "name": "BB Kombucha framboise hibiscus",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4,
-   "kcal": 17,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/074/511/415/9113/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "0745114159113"
-    }
-   ],
-   "barcodes": [
-    "0745114159113"
-   ],
-   "country": null,
-   "thumb": "img/3189f633c34995.webp"
-  },
-  {
-   "id": "off-5060467730211",
-   "barcode": "5060467730211",
-   "name": "Raspberry Kombucha",
-   "brand": "JARR",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4.3,
-   "kcal": 21,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/506/046/773/0211/front_fr.9.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "5060467730211"
-    }
-   ],
-   "barcodes": [
-    "5060467730211"
-   ],
-   "country": null,
-   "thumb": "img/3a613a44edf8eb.webp"
-  },
-  {
-   "id": "off-3770003933229",
-   "barcode": "3770003933229",
-   "name": "Kombucha",
-   "brand": "Vimaflore",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 6.8,
-   "kcal": 27,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/377/000/393/3229/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3770003933229"
-    }
-   ],
-   "barcodes": [
-    "3770003933229"
-   ],
-   "country": null,
-   "thumb": "img/e23669a440f49e.webp"
-  },
-  {
-   "id": "off-0628451526322",
-   "barcode": "0628451526322",
-   "name": "Kombucha",
-   "brand": "Y",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 3.4,
-   "kcal": 14.5,
-   "quantity": "514ml",
-   "image": "https://images.openfoodfacts.org/images/products/062/845/152/6322/front_en.21.400.jpg",
-   "ingredients": "FILTERED WATER, KOMBUCHA CULTURE, ORGANIC CANE SUGAR, ORGANIC |MANGOES, ORGANIC SENCHA TEA. MA/BB",
-   "description": null,
-   "labels": [],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "51,4 cl",
-     "container": null,
-     "barcode": "0628451526322"
-    }
-   ],
-   "barcodes": [
-    "0628451526322"
-   ],
-   "country": null,
-   "thumb": "img/878f1f054391a1.webp"
-  },
-  {
-   "id": "off-3770008826090",
-   "barcode": "3770008826090",
-   "name": "Kombucha Thé Vert",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 2,
-   "kcal": 10,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/377/000/882/6090/front_fr.10.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic",
-    "ab-agriculture-biologique"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3770008826090"
-    }
-   ],
-   "barcodes": [
-    "3770008826090",
-    "3701026305069",
-    "3701026304567"
-   ],
-   "country": null,
-   "price": null,
-   "region": null,
-   "style": null,
-   "thumb": "img/ddd83221109f6f.webp"
-  },
-  {
-   "id": "off-5430000619103",
-   "barcode": "5430000619103",
-   "name": "Kombucha",
-   "brand": "Ferm",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4,
-   "kcal": 20,
-   "quantity": "250 ml",
-   "image": "https://images.openfoodfacts.org/images/products/543/000/061/9103/front_fr.11.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic",
-    "be-bio-02"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "25 cl",
-     "container": null,
-     "barcode": "5430000619103"
-    }
-   ],
-   "barcodes": [
-    "5430000619103"
-   ],
-   "country": null,
-   "thumb": "img/3a37ec74380524.webp"
-  },
-  {
-   "id": "off-3770015456044",
-   "barcode": "3770015456044",
-   "name": "Hoppy",
-   "brand": "Marque à préciser",
-   "cat": "soft",
-   "abv": null,
-   "sugar": 2.5,
-   "kcal": 17,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/377/001/545/6044/front_fr.14.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "no-gluten",
-    "organic",
-    "eu-organic",
-    "ab-agriculture-biologique"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3770015456044"
-    }
-   ],
-   "barcodes": [
-    "3770015456044"
-   ],
-   "country": null,
-   "thumb": "img/e68356a65e0967.webp"
-  },
-  {
-   "id": "off-3770006064326",
-   "barcode": "3770006064326",
-   "name": "Kombucha aux houblons",
-   "brand": "Lökki",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4,
-   "kcal": 15.8,
-   "quantity": "33 cl",
-   "image": "https://images.openfoodfacts.org/images/products/377/000/606/4326/front_fr.27.400.jpg",
-   "ingredients": "[Kombucha Lökki (99,50%) : Eau filtrée, culture de kombucha*, sucre de canne blond du Paraguay*, thé vert Phongsaly du Laos*], houblons* (0,50%).",
-   "description": "Kombucha houblonné à froid",
-   "labels": [
-    "organic",
-    "eu-organic",
-    "fr-bio-01",
-    "biopartenaire"
-   ],
-   "origin": "Laos, Paraguay, Cavaillon, France, Provence",
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "33 cl",
-     "container": "Bouteille en verre",
-     "barcode": "3770006064326"
-    }
-   ],
-   "barcodes": [
-    "3770006064326"
-   ],
-   "country": "France",
-   "thumb": "img/e58f38021ffff0.webp"
-  },
-  {
-   "id": "off-5430000619141",
-   "barcode": "5430000619141",
-   "name": "Kombucha Blueberry Cassis",
-   "brand": "Ferm",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 3.8,
-   "kcal": 15,
-   "quantity": "250 ml",
-   "image": "https://images.openfoodfacts.org/images/products/543/000/061/9141/front_fr.35.400.jpg",
-   "ingredients": "Eau gazeuse, sucre non raffiné*, thé vert et noir*, jus de carotte violet*, arôme naturel de myrtille, arôme naturel de cassis. (*origine biologique).",
-   "description": null,
-   "labels": [
-    "no-gluten",
-    "organic",
-    "eu-organic",
-    "be-bio-02"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "25 cl",
-     "container": null,
-     "barcode": "5430000619141"
-    }
-   ],
-   "barcodes": [
-    "5430000619141"
-   ],
-   "country": null,
-   "thumb": "img/91626d956521ce.webp"
-  },
-  {
-   "id": "off-9350271000003",
-   "barcode": "9350271000003",
-   "name": "Organic kombucha ginger and lemon",
-   "brand": "Remedy",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": null,
-   "kcal": null,
-   "quantity": "750ml",
-   "image": "https://images.openfoodfacts.org/images/products/935/027/100/0003/front_en.3.400.jpg",
-   "ingredients": "Certified organic raw kombucha (sparkling water, wild kombucha culture*, black tea*, green tea*), ginger juice*, plant-based Sweeteners (erythritol* and steviol glycosides*), lemon juice*, natural ginger flavour. *Certified organic ingredients 0.0g Remedy natural live cultures are a result of our long-aged fermentation. 25 mg מו סנ6 סח 100 million 0.2g B C C IT SUGAR",
-   "description": null,
-   "labels": [
-    "bio"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "75 cl",
-     "container": null,
-     "barcode": "9350271000003"
-    }
-   ],
-   "barcodes": [
-    "9350271000003"
-   ],
-   "country": null,
-   "thumb": "img/11d49f85d811f7.webp"
-  },
-  {
-   "id": "off-3770015303027",
-   "barcode": "3770015303027",
-   "name": "Kombucha KLN",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 0,
-   "kcal": 2.4,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/377/001/530/3027/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3770015303027"
-    }
-   ],
-   "barcodes": [
-    "3770015303027"
-   ],
-   "country": null,
-   "thumb": "img/2e1ea434914aa9.webp"
-  },
-  {
-   "id": "off-3760239184755",
-   "barcode": "3760239184755",
-   "name": "Kombucha gingembre",
-   "brand": "Sélection des comptoirs",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4,
-   "kcal": 16,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/376/023/918/4755/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic",
-    "ab-agriculture-biologique"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3760239184755"
-    }
-   ],
-   "barcodes": [
-    "3760239184755"
-   ],
-   "country": null,
-   "thumb": "img/998308c80729a4.webp"
-  },
-  {
-   "id": "off-3770008826113",
-   "barcode": "3770008826113",
-   "name": "Kombucha Citron Combava",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 2,
-   "kcal": 10,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/377/000/882/6113/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic",
-    "ab-agriculture-biologique"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3770008826113"
-    }
-   ],
-   "barcodes": [
-    "3770008826113"
-   ],
-   "country": null,
-   "thumb": "img/293789eb325004.webp"
-  },
-  {
-   "id": "off-3760192498418",
-   "barcode": "3760192498418",
-   "name": "Kombucha",
-   "brand": "Karma",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 2.5,
-   "kcal": 11,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/376/019/249/8418/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3760192498418"
-    }
-   ],
-   "barcodes": [
-    "3760192498418",
-    "11296218",
-    "3760192499132"
-   ],
-   "country": null,
-   "price": null,
-   "region": null,
-   "style": null,
-   "thumb": "img/43640308cd71fa.webp"
-  },
-  {
-   "id": "off-0634438133490",
-   "barcode": "0634438133490",
-   "name": "Kombucha Hibiscus Rose",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4,
-   "kcal": 16,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/063/443/813/3490/front_en.12.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "0634438133490"
-    }
-   ],
-   "barcodes": [
-    "0634438133490"
-   ],
-   "country": null,
-   "thumb": "img/71ed0d8e353585.webp"
-  },
-  {
-   "id": "off-3770006135408",
-   "barcode": "3770006135408",
-   "name": "Kombucha Spirit / Gingembre Citron",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 2.9,
-   "kcal": 12,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/377/000/613/5408/front_fr.13.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3770006135408"
-    }
-   ],
-   "barcodes": [
-    "3770006135408"
-   ],
-   "country": null,
-   "thumb": "img/c0185882d98355.webp"
-  },
-  {
-   "id": "off-3770010589082",
-   "barcode": "3770010589082",
-   "name": "Kombucha Pêche",
-   "brand": "Jubiles",
-   "cat": "kombucha",
-   "abv": 1,
-   "sugar": 3,
-   "kcal": 13,
-   "quantity": "25 cL",
-   "image": "https://images.openfoodfacts.org/images/products/377/001/058/9082/front_fr.13.400.jpg",
-   "ingredients": "Eau filtrée, culture de kombucha, sucre blond de canne, thé noir Pu’er, arôme naturel de pêche. Ingrédients issus de l’agriculture biologique. Thé et sucre issus du commerce équitable.",
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic",
-    "fr-bio-01",
-    "ab-agriculture-biologique"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "25 cl",
-     "container": null,
-     "barcode": "3770010589082"
-    }
-   ],
-   "barcodes": [
-    "3770010589082"
-   ],
-   "country": null,
-   "thumb": "img/e00861f966ed56.webp"
-  },
-  {
-   "id": "off-3770006135415",
-   "barcode": "3770006135415",
-   "name": "Kombucha Spirit Cerise",
-   "brand": "So",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 2.9,
-   "kcal": 12,
-   "quantity": "330 ml",
-   "image": "https://images.openfoodfacts.org/images/products/377/000/613/5415/front_fr.12.400.jpg",
-   "ingredients": "Kombucha naturellement fermenté et carbonaté [eau filtrée, culture de kombucha*, sucre de canne blond*, thé vert Sencha longues feuilles (0,31%)], jus de cerise* (0,5%), arôme naturel de cerise (0,21%), fleurs d'hibiscus*. *issu de l'agriculture biologique",
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic",
-    "ab-agriculture-biologique"
-   ],
-   "origin": "France",
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "33 cl",
-     "container": null,
-     "barcode": "3770006135415"
-    }
-   ],
-   "barcodes": [
-    "3770006135415"
-   ],
-   "country": "France",
-   "thumb": "img/7827545595c17a.webp"
-  },
-  {
-   "id": "off-3760192490795",
-   "barcode": "3760192490795",
-   "name": "Kombucha Lemon",
-   "brand": "Karma",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 2.5,
-   "kcal": 11,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/376/019/249/0795/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3760192490795"
-    }
-   ],
-   "barcodes": [
-    "3760192490795"
-   ],
-   "country": null,
-   "thumb": "img/a5d2665211a086.webp"
-  },
-  {
-   "id": "off-3701407703835",
-   "barcode": "3701407703835",
-   "name": "Kombucha saveur originale",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4.5,
-   "kcal": 19,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/370/140/770/3835/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3701407703835"
-    }
-   ],
-   "barcodes": [
-    "3701407703835"
-   ],
-   "country": null,
-   "thumb": "img/f5dbf26afb58d8.webp"
-  },
-  {
-   "id": "off-3770015456068",
-   "barcode": "3770015456068",
-   "name": "Jasberry",
-   "brand": "Marque à préciser",
-   "cat": "soft",
-   "abv": null,
-   "sugar": 2.9,
-   "kcal": 19,
-   "quantity": "33CL",
-   "image": "https://images.openfoodfacts.org/images/products/377/001/545/6068/front_fr.22.400.jpg",
-   "ingredients": "Loven Kombucha 97,3% (eau filtrée, notre culture de kombucha*, sucre de canne blond du Brésil, the vert sencha de Chine* & thé noir du Sri Lanka), purée de framboise (25% thé vert jasmin* (0.2%). plusieurs semaines de fermentat et quelques bulles (gaz carbonique). Sans gluten. *Ingrédients issus de l'agriculture biologique. **Peut contenir des traces d'alcool suite à la fermentation Valeurs nutritionelles pour 100ml: Energie: 80 kJ/",
-   "description": null,
-   "labels": [
-    "no-gluten",
-    "organic",
-    "eu-organic",
-    "fr-bio-01",
-    "ab-agriculture-biologique"
-   ],
-   "origin": "fr:Lille",
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "33 cl",
-     "container": null,
-     "barcode": "3770015456068"
-    }
-   ],
-   "barcodes": [
-    "3770015456068"
-   ],
-   "country": "France",
-   "thumb": "img/acae464d506f55.webp"
-  },
-  {
-   "id": "off-3760266660123",
-   "barcode": "3760266660123",
-   "name": "Fresh coffee kombucha bio",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 3.4,
-   "kcal": 14,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/376/026/666/0123/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "bio"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3760266660123"
-    }
-   ],
-   "barcodes": [
-    "3760266660123"
-   ],
-   "country": null,
-   "thumb": "img/98d55268cafc82.webp"
-  },
-  {
-   "id": "off-3770006135156",
-   "barcode": "3770006135156",
-   "name": "Kombucha Menthe citron vert",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 2.9,
-   "kcal": 12,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/377/000/613/5156/front_fr.9.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic",
-    "fr-bio-01",
-    "ab-agriculture-biologique"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3770006135156"
-    }
-   ],
-   "barcodes": [
-    "3770006135156"
-   ],
-   "country": null,
-   "thumb": "img/b56fb8713d4b8e.webp"
-  },
-  {
-   "id": "off-3760266660192",
-   "barcode": "3760266660192",
-   "name": "Original Kombucha",
-   "brand": "R-Kombucha",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 3.4,
-   "kcal": 14,
-   "quantity": "33 cl",
-   "image": "https://images.openfoodfacts.org/images/products/376/026/666/0192/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "33 cl",
-     "container": "Bouteille en verre",
-     "barcode": "3760266660192"
-    }
-   ],
-   "barcodes": [
-    "3760266660192"
-   ],
-   "country": null,
-   "thumb": "img/59b2b45aa154f9.webp"
-  },
-  {
-   "id": "off-5600961127126",
-   "barcode": "5600961127126",
-   "name": "Kombucha ananas pêche",
-   "brand": "Prozis",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 5.9,
-   "kcal": 24,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/560/096/112/7126/front_en.14.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "vegan"
-   ],
-   "origin": null,
-   "popularity": 1,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "5600961127126"
-    }
-   ],
-   "barcodes": [
-    "5600961127126"
-   ],
-   "country": null,
-   "thumb": "img/0357323351aace.webp"
   },
   {
    "id": "off-3119780263615",
@@ -20824,1928 +16232,6 @@
    ],
    "country": null,
    "thumb": "img/c32e4ca116ddc8.webp"
-  },
-  {
-   "id": "off-3760266660925",
-   "barcode": "3760266660925",
-   "name": "Kombucha Bio Maté",
-   "brand": "R",
-   "cat": "kombucha",
-   "abv": 0.5,
-   "sugar": 2.2,
-   "kcal": 11,
-   "quantity": "33 cl",
-   "image": "https://images.openfoodfacts.org/images/products/376/026/666/0925/front_en.3.400.jpg",
-   "ingredients": "Kombucha (eau filtrée, sucre de canne blond*, thé vert Sencha*, culture de kombucha), maté vert*, dioxyde de carbone. *Ingrédients issus de l'Agriculture Biologique.",
-   "description": "Boisson fermentée, gazeuse, à base de thé vert et de maté, pasteurisée, biologique",
-   "labels": [
-    "organic",
-    "eu-organic",
-    "fr-bio-01",
-    "bio"
-   ],
-   "origin": "China, Brazil, Colombia, Fabriqué par Bio Brasseurs",
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "33 cl",
-     "container": null,
-     "barcode": "3760266660925"
-    }
-   ],
-   "barcodes": [
-    "3760266660925"
-   ],
-   "country": null,
-   "thumb": "img/c7b0e1c4b2c8c5.webp"
-  },
-  {
-   "id": "off-0627843794356",
-   "barcode": "0627843794356",
-   "name": "Origin Kombucha",
-   "brand": "Medicinal Kitchen",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 2,
-   "kcal": 10,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/062/784/379/4356/front_fr.4.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic"
-   ],
-   "origin": null,
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "0627843794356"
-    }
-   ],
-   "barcodes": [
-    "0627843794356"
-   ],
-   "country": null,
-   "thumb": "img/9d683c678a2683.webp"
-  },
-  {
-   "id": "off-0628110675026",
-   "barcode": "0628110675026",
-   "name": "Kombucha curcuma",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 3.7,
-   "kcal": 16,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/062/811/067/5026/front_fr.4.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [],
-   "origin": null,
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "0628110675026"
-    }
-   ],
-   "barcodes": [
-    "0628110675026"
-   ],
-   "country": null,
-   "thumb": "img/e55f487ec5c4e9.webp"
-  },
-  {
-   "id": "off-0705632712696",
-   "barcode": "0705632712696",
-   "name": "Kombucha Sangria",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 3.7,
-   "kcal": 19,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/070/563/271/2696/front_fr.4.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [],
-   "origin": null,
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "0705632712696"
-    }
-   ],
-   "barcodes": [
-    "0705632712696"
-   ],
-   "country": null,
-   "thumb": "img/0bae3f1a9f23a4.webp"
-  },
-  {
-   "id": "off-0818762000356",
-   "barcode": "0818762000356",
-   "name": "Kombucha citronnelle",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 9,
-   "kcal": 36,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/081/876/200/0356/front_fr.4.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [],
-   "origin": null,
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "0818762000356"
-    }
-   ],
-   "barcodes": [
-    "0818762000356"
-   ],
-   "country": null,
-   "thumb": "img/c81e58a589bf57.webp"
-  },
-  {
-   "id": "off-0818762001032",
-   "barcode": "0818762001032",
-   "name": "Organic Kombucha Mint & Chlorophyll",
-   "brand": "Rise",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 0.5,
-   "kcal": 13.5,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/081/876/200/1032/front_fr.15.400.jpg",
-   "ingredients": "Eau filtrée, sucre de canne*, culture de kombucha, thé noir*, chlorophylle, thé vert*, menthe poivrée gomme de xanthane.",
-   "description": null,
-   "labels": [
-    "organic",
-    "bio"
-   ],
-   "origin": null,
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "0818762001032"
-    }
-   ],
-   "barcodes": [
-    "0818762001032"
-   ],
-   "country": null,
-   "thumb": "img/0d4c750541f21e.webp"
-  },
-  {
-   "id": "off-0851861006089",
-   "barcode": "0851861006089",
-   "name": "Organic Original Kombucha Juice",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 2.5,
-   "kcal": 12.7,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/085/186/100/6089/front_en.15.400.jpg",
-   "ingredients": "Filtered water, kombucha culture (yeast and bacteria cultures), organic black tea, organic green tea, organic evaporated cane juice (sugar).",
-   "description": null,
-   "labels": [
-    "bio"
-   ],
-   "origin": null,
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "0851861006089"
-    }
-   ],
-   "barcodes": [
-    "0851861006089"
-   ],
-   "country": null,
-   "thumb": "img/5c0dc3f3b6b48f.webp"
-  },
-  {
-   "id": "off-3662676000639",
-   "barcode": "3662676000639",
-   "name": "Kombucha",
-   "brand": "Hanabi",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 6.4,
-   "kcal": 27,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/366/267/600/0639/front_fr.4.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic"
-   ],
-   "origin": null,
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3662676000639"
-    }
-   ],
-   "barcodes": [
-    "3662676000639"
-   ],
-   "country": null,
-   "thumb": "img/fbbc6daae1fd14.webp"
-  },
-  {
-   "id": "off-3760192490917",
-   "barcode": "3760192490917",
-   "name": "Kombucha",
-   "brand": "GreenAge",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 2,
-   "kcal": 10,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/376/019/249/0917/front_fr.17.400.jpg",
-   "ingredients": "100% kombucha",
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic",
-    "ab-agriculture-biologique"
-   ],
-   "origin": null,
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3760192490917"
-    }
-   ],
-   "barcodes": [
-    "3760192490917"
-   ],
-   "country": null,
-   "thumb": "img/55b47ed5d0ef6d.webp"
-  },
-  {
-   "id": "off-3760192498395",
-   "barcode": "3760192498395",
-   "name": "Kombucha Citron",
-   "brand": "Karma",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 0,
-   "kcal": 11,
-   "quantity": "500 ml",
-   "image": "https://images.openfoodfacts.org/images/products/376/019/249/8395/front_fr.15.400.jpg",
-   "ingredients": "98,5% Karma Kombucha [thé noir* du Kerala (eau filtrée + thé noir* ), sucre de canne blond* du Brésil (transformé durant la fermentation), culture de Kombucha*(bactéries et levures)], jus de citron*, extrait de citron*.",
-   "description": "Thé fermenté 100% bio et naturellement gazeux",
-   "labels": [
-    "organic",
-    "eu-organic"
-   ],
-   "origin": "France",
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "50 cl",
-     "container": "Bouteille en verre",
-     "barcode": "3760192498395"
-    }
-   ],
-   "barcodes": [
-    "3760192498395"
-   ],
-   "country": "France",
-   "thumb": "img/87846834ecc44f.webp"
-  },
-  {
-   "id": "off-3760198250089",
-   "barcode": "3760198250089",
-   "name": "Bio",
-   "brand": "Kombucha",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 8.5,
-   "kcal": 34,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/376/019/825/0089/front_fr.4.400.jpg",
-   "ingredients": "eau, sucre de cannel thé vert', mélisse', culture de kombucha* ingrédients issus de l'agriculture biologique",
-   "description": null,
-   "labels": [
-    "organic",
-    "bio"
-   ],
-   "origin": null,
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3760198250089"
-    }
-   ],
-   "barcodes": [
-    "3760198250089"
-   ],
-   "country": null,
-   "thumb": "img/52a2b4458e4d01.webp"
-  },
-  {
-   "id": "off-3770006064104",
-   "barcode": "3770006064104",
-   "name": "Kombucha",
-   "brand": "Pomme Betterave",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4.3,
-   "kcal": 28,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/377/000/606/4104/front_fr.4.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic",
-    "fr-bio-01"
-   ],
-   "origin": null,
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3770006064104"
-    }
-   ],
-   "barcodes": [
-    "3770006064104"
-   ],
-   "country": null,
-   "thumb": "img/e2fd5b6e65c023.webp"
-  },
-  {
-   "id": "off-3770006064128",
-   "barcode": "3770006064128",
-   "name": "Kombucha Carotte / Gingembre",
-   "brand": "Lökki",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4,
-   "kcal": 28,
-   "quantity": "75 cl",
-   "image": "https://images.openfoodfacts.org/images/products/377/000/606/4128/front_fr.4.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic",
-    "fr-bio-01",
-    "biopartenaire"
-   ],
-   "origin": null,
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "75 cl",
-     "container": null,
-     "barcode": "3770006064128"
-    }
-   ],
-   "barcodes": [
-    "3770006064128"
-   ],
-   "country": null,
-   "thumb": "img/359f62094d92e8.webp"
-  },
-  {
-   "id": "off-3770006064142",
-   "barcode": "3770006064142",
-   "name": "Kombucha Nature / Thé pu'er",
-   "brand": "Lökki",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4,
-   "kcal": 28,
-   "quantity": "75 cl",
-   "image": "https://images.openfoodfacts.org/images/products/377/000/606/4142/front_fr.4.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic",
-    "fr-bio-01",
-    "biopartenaire"
-   ],
-   "origin": null,
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "75 cl",
-     "container": null,
-     "barcode": "3770006064142"
-    }
-   ],
-   "barcodes": [
-    "3770006064142"
-   ],
-   "country": null,
-   "thumb": "img/d5497f2d4b569e.webp"
-  },
-  {
-   "id": "off-3770006064173",
-   "barcode": "3770006064173",
-   "name": "Kombucha Spiruline / Menthe",
-   "brand": "Lökki",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4,
-   "kcal": 28,
-   "quantity": "75 cl",
-   "image": null,
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic",
-    "fr-bio-01",
-    "biopartenaire"
-   ],
-   "origin": null,
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "75 cl",
-     "container": null,
-     "barcode": "3770006064173"
-    }
-   ],
-   "barcodes": [
-    "3770006064173"
-   ],
-   "country": null
-  },
-  {
-   "id": "off-3770006064197",
-   "barcode": "3770006064197",
-   "name": "Kombucha Hibiscus / Baie de Timur",
-   "brand": "Lökki",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4,
-   "kcal": 30,
-   "quantity": "75 cl",
-   "image": "https://images.openfoodfacts.org/images/products/377/000/606/4197/front_fr.4.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic",
-    "fr-bio-01",
-    "ab-agriculture-biologique",
-    "biopartenaire"
-   ],
-   "origin": null,
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "75 cl",
-     "container": null,
-     "barcode": "3770006064197"
-    }
-   ],
-   "barcodes": [
-    "3770006064197"
-   ],
-   "country": null,
-   "thumb": "img/58977ba623d6a2.webp"
-  },
-  {
-   "id": "off-3770010589020",
-   "barcode": "3770010589020",
-   "name": "Kom bucha",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4.8,
-   "kcal": 22,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/377/001/058/9020/front_fr.4.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic"
-   ],
-   "origin": null,
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3770010589020"
-    }
-   ],
-   "barcodes": [
-    "3770010589020"
-   ],
-   "country": null,
-   "thumb": "img/49256e738a71a7.webp"
-  },
-  {
-   "id": "off-4005892000011",
-   "barcode": "4005892000011",
-   "name": "Kombucha Getraenk",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 8.4,
-   "kcal": 46,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/400/589/200/0011/front_fr.13.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [],
-   "origin": null,
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "1 L",
-     "container": null,
-     "barcode": "4005892000011"
-    }
-   ],
-   "barcodes": [
-    "4005892000011"
-   ],
-   "country": null,
-   "thumb": "img/690d233f563d18.webp"
-  },
-  {
-   "id": "off-5400706615150",
-   "barcode": "5400706615150",
-   "name": "Kombucha natural",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4.3,
-   "kcal": 21,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/540/070/661/5150/front_fr.4.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic"
-   ],
-   "origin": null,
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "5400706615150"
-    }
-   ],
-   "barcodes": [
-    "5400706615150"
-   ],
-   "country": null,
-   "thumb": "img/7412c4722c836e.webp"
-  },
-  {
-   "id": "off-90280528",
-   "barcode": "90280528",
-   "name": "Carpe Diem Kombucha Quitte",
-   "brand": "Rauch",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4.4,
-   "kcal": 19,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/000/009/028/0528/front_fr.4.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [],
-   "origin": null,
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "90280528"
-    }
-   ],
-   "barcodes": [
-    "90280528"
-   ],
-   "country": null,
-   "thumb": "img/2ee9e139632689.webp"
-  },
-  {
-   "id": "off-9421904508040",
-   "barcode": "9421904508040",
-   "name": "Kombucha lemon gunger",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 2.2,
-   "kcal": 15,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/942/190/450/8040/front_fr.4.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [],
-   "origin": null,
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "9421904508040"
-    }
-   ],
-   "barcodes": [
-    "9421904508040"
-   ],
-   "country": null,
-   "thumb": "img/f33f87fb698ea4.webp"
-  },
-  {
-   "id": "off-5600787049237",
-   "barcode": "5600787049237",
-   "name": "Original",
-   "brand": "Captain",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": null,
-   "kcal": null,
-   "quantity": "400 ml",
-   "image": "https://images.openfoodfacts.org/images/products/560/078/704/9237/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic",
-    "pt-bio-05"
-   ],
-   "origin": null,
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "40 cl",
-     "container": null,
-     "barcode": "5600787049237"
-    }
-   ],
-   "barcodes": [
-    "5600787049237"
-   ],
-   "country": null,
-   "thumb": "img/ce903bf5e6e30a.webp"
-  },
-  {
-   "id": "off-5600787049503",
-   "barcode": "5600787049503",
-   "name": "Legendary fermented drink coconut",
-   "brand": "Captain",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 0,
-   "kcal": 23,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/560/078/704/9503/front_fr.14.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic",
-    "pt-bio-05"
-   ],
-   "origin": null,
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": "Bouteille plastique",
-     "barcode": "5600787049503"
-    }
-   ],
-   "barcodes": [
-    "5600787049503"
-   ],
-   "country": null,
-   "thumb": "img/89f19a9d9ec148.webp"
-  },
-  {
-   "id": "off-5430000619035",
-   "barcode": "5430000619035",
-   "name": "Kombucha Star Anise",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4,
-   "kcal": 20,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/543/000/061/9035/front_fr.15.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic"
-   ],
-   "origin": null,
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "5430000619035"
-    }
-   ],
-   "barcodes": [
-    "5430000619035"
-   ],
-   "country": null,
-   "thumb": "img/bf6e7336fe6227.webp"
-  },
-  {
-   "id": "off-5060534060005",
-   "barcode": "5060534060005",
-   "name": "LA Brewery Ginger Kombucha",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 3.5,
-   "kcal": 18,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/506/053/406/0005/front_fr.11.400.jpg",
-   "ingredients": "FILTERED WATER, GREEN TEA, BLACK TEA, ORGANIC SUGAR (GB-ORG-05), KOMBUCHA CULTURES, GINGER JUICE (2%), LEMON JUICE",
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic"
-   ],
-   "origin": null,
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "5060534060005"
-    }
-   ],
-   "barcodes": [
-    "5060534060005"
-   ],
-   "country": null,
-   "thumb": "img/a8443c57484622.webp"
-  },
-  {
-   "id": "off-3760198250539",
-   "barcode": "3760198250539",
-   "name": "Kombucha sans sucre",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 0,
-   "kcal": 57,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/376/019/825/0539/front_fr.4.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic"
-   ],
-   "origin": null,
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3760198250539"
-    }
-   ],
-   "barcodes": [
-    "3760198250539"
-   ],
-   "country": null,
-   "thumb": "img/e2112f3178d1ef.webp"
-  },
-  {
-   "id": "off-3701026305137",
-   "barcode": "3701026305137",
-   "name": "Kombucha sencha Paulette",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4,
-   "kcal": 18,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/370/102/630/5137/front_fr.4.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic"
-   ],
-   "origin": null,
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3701026305137"
-    }
-   ],
-   "barcodes": [
-    "3701026305137"
-   ],
-   "country": null,
-   "thumb": "img/d531401ecedb80.webp"
-  },
-  {
-   "id": "off-5425016890585",
-   "barcode": "5425016890585",
-   "name": "Kombucha Rooibos Basic",
-   "brand": "Thylbert",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 0.2,
-   "kcal": 4,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/542/501/689/0585/front_fr.16.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic"
-   ],
-   "origin": null,
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "5425016890585"
-    }
-   ],
-   "barcodes": [
-    "5425016890585"
-   ],
-   "country": null,
-   "thumb": "img/fd50b7b12eaebc.webp"
-  },
-  {
-   "id": "off-3662676000646",
-   "barcode": "3662676000646",
-   "name": "Organic tea kombucha",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 6.4,
-   "kcal": 27,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/366/267/600/0646/front_fr.4.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "bio"
-   ],
-   "origin": null,
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3662676000646"
-    }
-   ],
-   "barcodes": [
-    "3662676000646"
-   ],
-   "country": null,
-   "thumb": "img/2475ad83383c4f.webp"
-  },
-  {
-   "id": "off-0705632742631",
-   "barcode": "0705632742631",
-   "name": "Kombucha Fruits Rouges Gourmands",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4,
-   "kcal": 12,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/070/563/274/2631/front_fr.4.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic",
-    "ab-agriculture-biologique"
-   ],
-   "origin": null,
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "0705632742631"
-    }
-   ],
-   "barcodes": [
-    "0705632742631",
-    "0634438516149"
-   ],
-   "country": null,
-   "price": null,
-   "region": null,
-   "style": null,
-   "thumb": "img/ca7a4763aa5a7a.webp"
-  },
-  {
-   "id": "off-5060587580017",
-   "barcode": "5060587580017",
-   "name": "N°1 kombucha",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 3.8,
-   "kcal": 16,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/506/058/758/0017/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [],
-   "origin": null,
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "5060587580017"
-    }
-   ],
-   "barcodes": [
-    "5060587580017"
-   ],
-   "country": null,
-   "thumb": "img/53579b9249493a.webp"
-  },
-  {
-   "id": "off-5060593390365",
-   "barcode": "5060593390365",
-   "name": "Kombucha Bio Organic Raspberry and Lemon",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 1.5,
-   "kcal": 10,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/506/059/339/0365/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic",
-    "bio"
-   ],
-   "origin": null,
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "5060593390365"
-    }
-   ],
-   "barcodes": [
-    "5060593390365"
-   ],
-   "country": null,
-   "thumb": "img/0ac2f261f57fcf.webp"
-  },
-  {
-   "id": "off-0745114159106",
-   "barcode": "0745114159106",
-   "name": "Kombucha mangue passion curcuma",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4.5,
-   "kcal": 19,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/074/511/415/9106/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [],
-   "origin": null,
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "0745114159106"
-    }
-   ],
-   "barcodes": [
-    "0745114159106"
-   ],
-   "country": null,
-   "thumb": "img/d4f603168f0549.webp"
-  },
-  {
-   "id": "off-3770013582035",
-   "barcode": "3770013582035",
-   "name": "Kombucha romarin myrtilles lavandes",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 3.2,
-   "kcal": 14,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/377/001/358/2035/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic"
-   ],
-   "origin": null,
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3770013582035"
-    }
-   ],
-   "barcodes": [
-    "3770013582035"
-   ],
-   "country": null
-  },
-  {
-   "id": "off-0705632712689",
-   "barcode": "0705632712689",
-   "name": "Kombucha fraise menthe",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4.2,
-   "kcal": 17,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/070/563/271/2689/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic"
-   ],
-   "origin": null,
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "0705632712689"
-    }
-   ],
-   "barcodes": [
-    "0705632712689",
-    "0652733655349"
-   ],
-   "country": null,
-   "price": null,
-   "region": null,
-   "style": null,
-   "thumb": "img/21ba318498a72c.webp"
-  },
-  {
-   "id": "off-0634438493983",
-   "barcode": "0634438493983",
-   "name": "Kombucha pomme verte",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4.5,
-   "kcal": 25,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/063/443/849/3983/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic",
-    "vegan",
-    "the-vegan-society",
-    "ab-agriculture-biologique"
-   ],
-   "origin": null,
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "0634438493983"
-    }
-   ],
-   "barcodes": [
-    "0634438493983"
-   ],
-   "country": null,
-   "thumb": "img/41154fab5b4e48.webp"
-  },
-  {
-   "id": "off-3760198250102",
-   "barcode": "3760198250102",
-   "name": "Kombucha bio à la Mélisse",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": null,
-   "kcal": null,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/376/019/825/0102/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic",
-    "bio"
-   ],
-   "origin": null,
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3760198250102"
-    }
-   ],
-   "barcodes": [
-    "3760198250102"
-   ],
-   "country": null,
-   "thumb": "img/091e0e42768ed2.webp"
-  },
-  {
-   "id": "off-3760192496346",
-   "barcode": "3760192496346",
-   "name": "Grenade boost",
-   "brand": "Karma",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 2.5,
-   "kcal": 11,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/376/019/249/6346/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic"
-   ],
-   "origin": null,
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3760192496346"
-    }
-   ],
-   "barcodes": [
-    "3760192496346"
-   ],
-   "country": null,
-   "thumb": "img/9b39fe2598734c.webp"
-  },
-  {
-   "id": "off-3770010716556",
-   "barcode": "3770010716556",
-   "name": "Kombucha a l'hibiscus et gingembre",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4.5,
-   "kcal": 22,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/377/001/071/6556/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [],
-   "origin": null,
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3770010716556"
-    }
-   ],
-   "barcodes": [
-    "3770010716556"
-   ],
-   "country": null
-  },
-  {
-   "id": "off-3770014887023",
-   "barcode": "3770014887023",
-   "name": "Kanope kombucha",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 3.8,
-   "kcal": 15,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/377/001/488/7023/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic",
-    "ab-agriculture-biologique"
-   ],
-   "origin": null,
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3770014887023"
-    }
-   ],
-   "barcodes": [
-    "3770014887023"
-   ],
-   "country": null,
-   "thumb": "img/d35646037f44c4.webp"
-  },
-  {
-   "id": "off-0628451526315",
-   "barcode": "0628451526315",
-   "name": "Kombucha Framboise Inspiration",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 3.4,
-   "kcal": 14.5,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/062/845/152/6315/front_fr.9.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [],
-   "origin": null,
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "0628451526315"
-    }
-   ],
-   "barcodes": [
-    "0628451526315"
-   ],
-   "country": null,
-   "thumb": "img/1452cf99fab6cb.webp"
-  },
-  {
-   "id": "off-0658939658856",
-   "barcode": "0658939658856",
-   "name": "Vitae Kombucha",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 1.6,
-   "kcal": 7,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/065/893/965/8856/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "no-gluten"
-   ],
-   "origin": null,
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "0658939658856"
-    }
-   ],
-   "barcodes": [
-    "0658939658856"
-   ],
-   "country": null,
-   "thumb": "img/8e03801c17ab7d.webp"
-  },
-  {
-   "id": "off-3760255410319",
-   "barcode": "3760255410319",
-   "name": "Kali Kombucha grenade",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 3,
-   "kcal": 14,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/376/025/541/0319/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic"
-   ],
-   "origin": null,
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3760255410319"
-    }
-   ],
-   "barcodes": [
-    "3760255410319"
-   ],
-   "country": null,
-   "thumb": "img/22788c92beac27.webp"
-  },
-  {
-   "id": "off-3770007360137",
-   "barcode": "3770007360137",
-   "name": "Kombucha the vert de normandie",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": null,
-   "kcal": null,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/377/000/736/0137/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic"
-   ],
-   "origin": null,
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3770007360137"
-    }
-   ],
-   "barcodes": [
-    "3770007360137"
-   ],
-   "country": null,
-   "thumb": "img/a030248468abd3.webp"
-  },
-  {
-   "id": "off-0634438103769",
-   "barcode": "0634438103769",
-   "name": "Kombucha l'eau à la bouche",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4,
-   "kcal": 16,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/063/443/810/3769/front_fr.9.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "vegan",
-    "the-vegan-society"
-   ],
-   "origin": null,
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "0634438103769"
-    }
-   ],
-   "barcodes": [
-    "0634438103769"
-   ],
-   "country": null,
-   "thumb": "img/76b2b5a8da77bb.webp"
-  },
-  {
-   "id": "off-42401940",
-   "barcode": "42401940",
-   "name": "Kombucha",
-   "brand": "Harvest Moon",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4.5,
-   "kcal": 23,
-   "quantity": "250 ml",
-   "image": "https://images.openfoodfacts.org/images/products/000/004/240/1940/front_fr.8.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic"
-   ],
-   "origin": null,
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "25 cl",
-     "container": null,
-     "barcode": "42401940"
-    }
-   ],
-   "barcodes": [
-    "42401940"
-   ],
-   "country": null,
-   "thumb": "img/fc48ebb22ffa01.webp"
-  },
-  {
-   "id": "off-8719327178706",
-   "barcode": "8719327178706",
-   "name": "Raw and organic kombucha",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4.6,
-   "kcal": 18.4,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/871/932/717/8706/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic",
-    "bio"
-   ],
-   "origin": null,
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "8719327178706"
-    }
-   ],
-   "barcodes": [
-    "8719327178706"
-   ],
-   "country": null,
-   "thumb": "img/191f5d9c505e37.webp"
-  },
-  {
-   "id": "off-3770013582028",
-   "barcode": "3770013582028",
-   "name": "Kombucha Thé Putharjhora vert et noir",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 3.1,
-   "kcal": 14,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/377/001/358/2028/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic"
-   ],
-   "origin": null,
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3770013582028"
-    }
-   ],
-   "barcodes": [
-    "3770013582028"
-   ],
-   "country": null,
-   "thumb": "img/3543e8757d6573.webp"
-  },
-  {
-   "id": "off-6000000000002",
-   "barcode": "6000000000002",
-   "name": "Kombucha Griottes & Menthe Bio",
-   "brand": "Kazidomi",
-   "cat": "kombucha",
-   "abv": 0.5,
-   "sugar": 4.6,
-   "kcal": 18,
-   "quantity": "330 mL",
-   "image": "https://images.openfoodfacts.org/images/products/600/000/000/0002/front_fr.22.400.jpg",
-   "ingredients": "Infusion de plantes et de thé* (94,5%) (eau minérale naturelle, sucre de canne brut*, thé vert*, thé noir*, feuilles de maté*, fleurs de tilleul*, verveine citronnée*, fleurs de bleuet*, mélisse*, menthe nana*, herbes d'ortie*, aspérule*, fleurs de su - reau*, feuilles de framboisier*, fleurs de calendula*, feuilles de mûre*, racine de réglisse*), jus de fruit de la passion* (4%), jus de citron* (1,5%), culture de kombucha, gaz car - bonique naturel. (*issu de l'agriculture biologique). ing organic drink",
-   "description": "Kombucha Griottes & Menthe",
-   "labels": [
-    "organic",
-    "eu-organic",
-    "bio"
-   ],
-   "origin": "Allemagne",
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "33 cl",
-     "container": "Bouteille en verre",
-     "barcode": "6000000000002"
-    }
-   ],
-   "barcodes": [
-    "6000000000002"
-   ],
-   "country": "Allemagne",
-   "thumb": "img/8cc74a11e23c69.webp"
-  },
-  {
-   "id": "off-3770013582042",
-   "barcode": "3770013582042",
-   "name": "Kombucha romarin myrtilles lavande",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 0,
-   "kcal": 14,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/377/001/358/2042/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic"
-   ],
-   "origin": null,
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3770013582042"
-    }
-   ],
-   "barcodes": [
-    "3770013582042"
-   ],
-   "country": null,
-   "thumb": "img/45a96c9f20528e.webp"
-  },
-  {
-   "id": "off-3266191040127",
-   "barcode": "3266191040127",
-   "name": "Kombucha Chaï Noir Epices",
-   "brand": "La Vie Claire",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 3.8,
-   "kcal": 16,
-   "quantity": "50 cl",
-   "image": "https://images.openfoodfacts.org/images/products/326/619/104/0127/front_fr.3.400.jpg",
-   "ingredients": "[Kombucha 96% : eau filtrée, culture de kombucha*, sucre de canne blond*, thé vert* (0,4%)], litchi* (3%), framboise* (1%)",
-   "description": null,
-   "labels": [
-    "organic",
-    "eu-organic",
-    "ab-agriculture-biologique"
-   ],
-   "origin": "Provence",
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "50 cl",
-     "container": "Bouteille en verre",
-     "barcode": "3266191040127"
-    }
-   ],
-   "barcodes": [
-    "3266191040127"
-   ],
-   "country": "France",
-   "thumb": "img/59e927f9ca0b73.webp"
-  },
-  {
-   "id": "off-6000000000001",
-   "barcode": "6000000000001",
-   "name": "Kombucha Citron Vert & Gingembre Bio",
-   "brand": "Kazidomi",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4.6,
-   "kcal": 18,
-   "quantity": "330 ml",
-   "image": "https://images.openfoodfacts.org/images/products/600/000/000/0001/front_fr.8.400.jpg",
-   "ingredients": "Extraits de thé et plantes fermentés* (94,5%) (eau minérale naturelle, thé vert*, thé noir*, feuilles de maté, fleurs de tilleul*, verveine citronnée*, fleurs de bleuet*, mélisse*, menthe verte*, ortie*, aspérule odorante*, fleurs de sureau*, feuilles de framboisier*, fleurs de calendula*, feuilles de mûrier*, racine de réglisse*), sucre de canne brut* (2%), jus de citron vert* (2%), jus de gingem - bre* (1,5%) (gingembre*, jus concentré de citron*), culture de kombucha, gaz carbonique naturel, alcool (<0,5% vol.). (issu de l'agriculture biologique). Boisson pasteurisée. Conseils d'utilisation : avant ouverture",
-   "description": "Kombucha Citron Vert & Gingembre Bio 330ml",
-   "labels": [
-    "organic",
-    "eu-organic",
-    "bio"
-   ],
-   "origin": "Allemagne",
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "33 cl",
-     "container": "Bouteille en verre",
-     "barcode": "6000000000001"
-    }
-   ],
-   "barcodes": [
-    "6000000000001"
-   ],
-   "country": "Allemagne",
-   "thumb": "img/39e4d800a71849.webp"
-  },
-  {
-   "id": "off-3701407703859",
-   "barcode": "3701407703859",
-   "name": "Kombucha Bio hibiscus myrtille",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4.4,
-   "kcal": 22,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/370/140/770/3859/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [
-    "organic",
-    "bio"
-   ],
-   "origin": null,
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3701407703859"
-    }
-   ],
-   "barcodes": [
-    "3701407703859"
-   ],
-   "country": null,
-   "thumb": "img/1681a593475ee9.webp"
-  },
-  {
-   "id": "off-3760266660000",
-   "barcode": "3760266660000",
-   "name": "Kombucha nature",
-   "brand": "Kyo",
-   "cat": "kombucha",
-   "abv": 0,
-   "sugar": 3.4,
-   "kcal": 14,
-   "quantity": "33 cl",
-   "image": "https://images.openfoodfacts.org/images/products/376/026/666/0000/front_fr.3.400.jpg",
-   "ingredients": "Kombucha [eau, çulture de kombucha 9,5% (bactéries et levures (dont bêta-glucanes de levure (Saccharomyces cerevisiae))], sucre de canne blond non raffiné 6%, thé vert Sencha 0,5%, dioxyde de carbone.",
-   "description": "Kombucha - thé vert fermenté",
-   "labels": [
-    "no-gluten",
-    "organic",
-    "eu-organic",
-    "vegan",
-    "fr-bio-01",
-    "ab-agriculture-biologique"
-   ],
-   "origin": "France",
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": "33 cl",
-     "container": "Bouteille en verre",
-     "barcode": "3760266660000"
-    }
-   ],
-   "barcodes": [
-    "3760266660000"
-   ],
-   "country": "France",
-   "thumb": "img/6d147113ece824.webp"
-  },
-  {
-   "id": "off-7461547765563",
-   "barcode": "7461547765563",
-   "name": "Kombucha Fruits rouges",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4,
-   "kcal": 16,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/746/154/776/5563/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [],
-   "origin": null,
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "7461547765563"
-    }
-   ],
-   "barcodes": [
-    "7461547765563"
-   ],
-   "country": null,
-   "thumb": "img/391445dc91dec9.webp"
-  },
-  {
-   "id": "off-3770014887030",
-   "barcode": "3770014887030",
-   "name": "Kombucha Jun",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 5.2,
-   "kcal": 22,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/377/001/488/7030/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [],
-   "origin": null,
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3770014887030"
-    }
-   ],
-   "barcodes": [
-    "3770014887030"
-   ],
-   "country": null,
-   "thumb": "img/ad5ef8d9c5500e.webp"
-  },
-  {
-   "id": "off-3770014887016",
-   "barcode": "3770014887016",
-   "name": "Kanopé Kombucha (gingembre & galanga)",
-   "brand": "Marque à préciser",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 0.2,
-   "kcal": 17,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/377/001/488/7016/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [],
-   "origin": null,
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3770014887016"
-    }
-   ],
-   "barcodes": [
-    "3770014887016"
-   ],
-   "country": null,
-   "thumb": "img/ec2a6fb78d6069.webp"
-  },
-  {
-   "id": "off-3760330250007",
-   "barcode": "3760330250007",
-   "name": "Kombucha",
-   "brand": "Riviera",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 4.3,
-   "kcal": 21,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/376/033/025/0007/front_fr.4.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [],
-   "origin": null,
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "3760330250007"
-    }
-   ],
-   "barcodes": [
-    "3760330250007"
-   ],
-   "country": null,
-   "thumb": "img/6aaa59b92e54de.webp"
-  },
-  {
-   "id": "off-5600961132021",
-   "barcode": "5600961132021",
-   "name": "Kombucha framboise",
-   "brand": "Prozis",
-   "cat": "kombucha",
-   "abv": null,
-   "sugar": 5.9,
-   "kcal": 24,
-   "quantity": null,
-   "image": "https://images.openfoodfacts.org/images/products/560/096/113/2021/front_fr.3.400.jpg",
-   "ingredients": null,
-   "description": null,
-   "labels": [],
-   "origin": null,
-   "popularity": 0,
-   "source": "off",
-   "formats": [
-    {
-     "quantity": null,
-     "container": null,
-     "barcode": "5600961132021"
-    }
-   ],
-   "barcodes": [
-    "5600961132021"
-   ],
-   "country": null,
-   "thumb": "img/525996db15582b.webp"
   },
   {
    "id": "cur-tandem-meme-pas-mal",
@@ -24017,6 +17503,30 @@
    "region": "Charente",
    "note": null,
    "sourceUrl": "https://www.risedrinks.com/",
+   "retailers": [],
+   "source": "curated",
+   "formats": [],
+   "barcodes": [],
+   "labels": [],
+   "country": "France"
+  },
+  {
+   "id": "cur-foliz-kombucha",
+   "barcode": null,
+   "name": "Kombucha",
+   "brand": "Foliz",
+   "cat": "kombucha",
+   "abv": null,
+   "sugar": null,
+   "kcal": null,
+   "quantity": null,
+   "price": null,
+   "image": null,
+   "popularity": 0,
+   "style": "Kombucha",
+   "region": "Gers",
+   "note": null,
+   "sourceUrl": "https://kombucha-mania.com/marque-kombucha/",
    "retailers": [],
    "source": "curated",
    "formats": [],
@@ -30902,6 +24412,47 @@
    "thumb": "img/ff16ade8cc67b6.webp"
   },
   {
+   "id": "cur-archipel-kombucha-framboisier-bio",
+   "barcode": "3770017807066",
+   "name": "Kombucha framboisier bio",
+   "brand": "Archipel",
+   "cat": "kombucha",
+   "abv": null,
+   "sugar": null,
+   "kcal": null,
+   "quantity": null,
+   "price": "4,50 €",
+   "image": "https://cdn.shopify.com/s/files/1/0647/1404/7754/files/archipel-kombucha-framboisier-bioarchipelsanzalc-cave-sans-alcool-pour-adultes-decomplexes-965759.jpg?v=1726396365",
+   "popularity": 0,
+   "style": null,
+   "region": null,
+   "note": null,
+   "sourceUrl": "https://www.sanzalc.com",
+   "retailers": [
+    "Gueule de Joie",
+    "Sanzalc"
+   ],
+   "source": "curated",
+   "formats": [
+    {
+     "quantity": null,
+     "container": null,
+     "barcode": "3770017807066"
+    }
+   ],
+   "barcodes": [
+    "3770017807066"
+   ],
+   "description": "Archipel Kombucha framboisier bio est un résultat tout en tension et délicatesse. L’expression de la feuille de framboisier donne la sensation de la pulpe du fruit.\nC'est le résultat d'un long travail avec des petits producteurs pour valoriser leurs feuilles et exprimer leur caractère à travers notre fermentation de kombucha.\n⚠️ Le Framboisier peut-être déconseillé pendant la grossesse.",
+   "labels": [
+    "bio"
+   ],
+   "country": null,
+   "shopUrls": {
+    "Sanzalc": "https://www.sanzalc.com/products/archipel-kombucha-figuier-bio"
+   }
+  },
+  {
    "id": "cur-mash-gang-chug",
    "barcode": "5061078820032",
    "name": "Chug",
@@ -31972,6 +25523,85 @@
     "Sanzalc": "https://www.sanzalc.com/products/aperitif-anise-cristal-100-sans-alcool"
    },
    "thumb": "img/754884ee9d8e3c.webp"
+  },
+  {
+   "id": "cur-archipel-kombucha-clementine-bio",
+   "barcode": "3770017807356",
+   "name": "Kombucha clémentine bio",
+   "brand": "Archipel",
+   "cat": "kombucha",
+   "abv": 0,
+   "sugar": null,
+   "kcal": null,
+   "quantity": null,
+   "price": "4,50 €",
+   "image": "https://cdn.shopify.com/s/files/1/0647/1404/7754/files/archipel-kombucha-clementine-bioarchipelsanzalc-cave-sans-alcool-pour-adultes-decomplexes-542072.jpg?v=1726396367",
+   "popularity": 0,
+   "style": null,
+   "region": null,
+   "note": null,
+   "sourceUrl": "https://www.sanzalc.com",
+   "retailers": [
+    "Sanzalc"
+   ],
+   "source": "curated",
+   "formats": [
+    {
+     "quantity": null,
+     "container": null,
+     "barcode": "3770017807356"
+    }
+   ],
+   "barcodes": [
+    "3770017807356"
+   ],
+   "description": "Archipel Kombucha clémentine bio est 100% clémentine au nez. Suave et frais. Une note d’agrume s’associant à merveille à l’acidité du kombucha. Des parfums de fleurs d’oranger gourmandes et suaves.\nC'est le résultat d'un long travail avec des petits producteurs pour valoriser leurs feuilles, ici Jean-Do Valentini en Corse, et exprimer leur caractère à travers notre fermentation de kombucha.",
+   "labels": [
+    "bio"
+   ],
+   "country": "France",
+   "shopUrls": {
+    "Sanzalc": "https://www.sanzalc.com/products/archipel-kombucha-clementine-bio"
+   }
+  },
+  {
+   "id": "cur-bertinchamps-passion",
+   "barcode": "5425033249939",
+   "name": "Passion",
+   "brand": "Bertinchamps",
+   "cat": "biere",
+   "abv": 0,
+   "sugar": null,
+   "kcal": null,
+   "quantity": null,
+   "price": "3,50 €",
+   "image": "https://cdn.shopify.com/s/files/1/0647/1404/7754/files/Bertichamps-0.0PassionZero.webp?v=1721907083",
+   "popularity": 0,
+   "style": null,
+   "region": null,
+   "note": null,
+   "sourceUrl": "https://www.sanzalc.com",
+   "retailers": [
+    "Sanzalc"
+   ],
+   "source": "curated",
+   "formats": [
+    {
+     "quantity": null,
+     "container": null,
+     "barcode": "5425033249939"
+    }
+   ],
+   "barcodes": [
+    "5425033249939"
+   ],
+   "description": "La bière Bertinchamps Passion sans alcool 0,0% est la version artisanale d'une bière belge sans alcool fruitée qui marie habilement l’amertume légère de la bière avec la douceur acidulée et exotique du fruit de la passion.\n0% alcool, 100% plaisir !\nSe consomme à toute heure du jour et de la nuit!",
+   "labels": [],
+   "country": null,
+   "shopUrls": {
+    "Sanzalc": "https://www.sanzalc.com/products/biere-bertinchamps-passion-sans-alcool-0-0"
+   },
+   "thumb": "img/4b4fff3646b292.webp"
   },
   {
    "id": "cur-bergdolt-reif-nett-rouge-reverse-nett",
@@ -33208,6 +26838,46 @@
     "Sanzalc": "https://www.sanzalc.com/products/kombucha-goodsy-fruit-de-la-passion"
    },
    "thumb": "img/6749d9421a4e08.webp"
+  },
+  {
+   "id": "cur-goodsy-kombucha-gingembre",
+   "barcode": "0633710760638",
+   "name": "Kombucha gingembre",
+   "brand": "Goodsy",
+   "cat": "kombucha",
+   "abv": null,
+   "sugar": null,
+   "kcal": null,
+   "quantity": null,
+   "price": "3,40 €",
+   "image": "https://cdn.shopify.com/s/files/1/0647/1404/7754/files/Capture-decran-2024-06-24-131805.png?v=1735832171",
+   "popularity": 0,
+   "style": null,
+   "region": null,
+   "note": null,
+   "sourceUrl": "https://www.sanzalc.com",
+   "retailers": [
+    "Sanzalc"
+   ],
+   "source": "curated",
+   "formats": [
+    {
+     "quantity": null,
+     "container": null,
+     "barcode": "0633710760638"
+    }
+   ],
+   "barcodes": [
+    "0633710760638"
+   ],
+   "description": "Plongez dans une expérience épicée et pétillante avec notre Kombucha Goodsy gingembre .\nSavourez la fusion parfaite entre la fraîcheur de notre boisson et la vivacité du gingembre, pour une sensation revigorante à chaque gorgée.\nLaissez-vous envoûter par son caractère unique et sa saveur exaltante, et laissez le gingembre dynamiser votre journée avec énergie et vitalité.",
+   "labels": [
+    "bio"
+   ],
+   "country": "Italie",
+   "shopUrls": {
+    "Sanzalc": "https://www.sanzalc.com/products/kombucha-goodsy-gingembre"
+   }
   },
   {
    "id": "cur-prizm-nolo-sour-ananas",
